@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 08:15",
+ "updated": "2026-12-02 15:12",
  "criteria": {
   "regions": [
    "경기",
@@ -136,13 +136,13 @@
   {
    "name": "온비드 공매",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "message": ""
   },
   {
    "name": "뉴스",
    "ok": true,
-   "count": 14,
+   "count": 15,
    "message": ""
   },
   {
@@ -290,6 +290,51 @@
    "is_new": false
   },
   {
+   "id": "onbid:2026-1000-058042",
+   "src": "온비드 공매",
+   "title": "경기도 용인시 처인구 원삼면 가재월리 420 창고시설",
+   "addr": "경기도 용인시 처인구 원삼면",
+   "sido": "경기",
+   "usage": "산업용및기타특수용건물 > 창고시설",
+   "org": "한국자산관리공사",
+   "prpt": "기타일반재산",
+   "area_py": 4798,
+   "land_py": 6053,
+   "appraisal_eok": 356.5,
+   "price_eok": 356.5,
+   "price_note": "최저입찰가(감정가의 100%)",
+   "fails": 3,
+   "status": "수의계약 가능(최종입찰 2026-12)",
+   "deadline": "2026-12-01 17:00",
+   "url": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?cltrScrnGrpCd=0001&cltrPrptDivCd=0005&onbidCltrno=2072027&onbidPbancNo=914998&pbctNo=10122414&pbctCdtnNo=6293909",
+   "cold": false,
+   "loc_tier": 1,
+   "price_tier": 2,
+   "grade": "B",
+   "why": "상온/미확인 · 위치 1순위 · 금액 2순위 · 규모 적정",
+   "first_seen": "2026-12-02 15:12",
+   "is_new": true
+  },
+  {
+   "id": "news:감정가보다19싸게매입코람코리츠안양물류센터편입",
+   "src": "뉴스",
+   "title": "\"감정가보다 19% 싸게 매입…\" 코람코리츠, 안양 물류센터 편입",
+   "addr": "",
+   "sido": "",
+   "org": "파이낸셜뉴스",
+   "status": "보도",
+   "date": "2026-10-27",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ucXp1MTcwZW9rY3ZOdmxPYWhoREc2NXlOQ2VhSmJxOC15bV9nYVRZRWJ1dDZsS1Bzbk92TlUzbDRNTnhITHRMUkpDUXpJTkFNYmowSmJsU2dBZw?oc=5",
+   "query": "물류센터 매각 우선협상",
+   "cold": false,
+   "loc_tier": null,
+   "price_tier": null,
+   "grade": "C",
+   "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
+   "first_seen": "2026-12-02 15:12",
+   "is_new": true
+  },
+  {
    "id": "news:CBREIM화성덕절리물류센터부지인수해3만평규모로직접개발",
    "src": "뉴스",
    "title": "CBRE IM, 화성 덕절리 물류센터 부지 인수해 3만평 규모로 직접 개발",
@@ -306,25 +351,6 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 1순위 · 금액 미상",
    "first_seen": "2026-11-26 23:32",
-   "is_new": false
-  },
-  {
-   "id": "news:남양물류센터매각한하인즈수익자동일한일죽물류센터매각자문사에세빌스SPI",
-   "src": "뉴스",
-   "title": "남양 물류센터 매각한 하인즈, 수익자 동일한 '일죽 물류센터' 매각자문사에 세빌스 - SPI",
-   "addr": "",
-   "sido": "",
-   "org": "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스",
-   "status": "보도",
-   "date": "2026-11-27",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WN05PUzhqRk5yUFJJMUNjR3lFQzQ2TlkzdnpRR0pQekM1ckt3ZTJ0ZFczb1VFQVc2Ymk5UEUxMEpENVAtYk1ZT3luOGh1SVJLZ2JTNmZpZnpqT2M?oc=5",
-   "query": "저온 물류센터 매각",
-   "cold": false,
-   "loc_tier": null,
-   "price_tier": null,
-   "grade": "C",
-   "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
-   "first_seen": "2026-11-28 13:21",
    "is_new": false
   },
   {
@@ -539,6 +565,25 @@
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-10-31 18:25",
    "is_new": false
+  },
+  {
+   "id": "news:코람코라이프인프라리츠유증없이안양물류센터2700억인수",
+   "src": "뉴스",
+   "title": "코람코라이프인프라리츠, 유증 없이 안양물류센터 2700억 인수",
+   "addr": "",
+   "sido": "",
+   "org": "이투데이",
+   "status": "보도",
+   "date": "2026-10-27",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0MmRiTEFiMWF4dDlrVzVhclptODZWU0pPemdWdnRkUExkSDdsRkhBeXJoeUJPVGptODhYcmo3bG8wQVVJNzZuN1NjaURtaVNCbUFZVQ?oc=5",
+   "query": "물류센터 매각 우선협상",
+   "cold": false,
+   "loc_tier": null,
+   "price_tier": null,
+   "grade": "C",
+   "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
+   "first_seen": "2026-12-02 15:12",
+   "is_new": true
   },
   {
    "id": "news:투자자금회수나선LF물류센터2700억에매각",
