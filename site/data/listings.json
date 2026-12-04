@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 14:36",
+ "updated": "2026-12-04 20:19",
  "criteria": {
   "regions": [
    "경기",
@@ -143,7 +143,7 @@
    "name": "뉴스",
    "ok": true,
    "count": 12,
-   "message": ""
+   "message": "냉동창고 매각: not well-formed (invalid token): line 1, column 252; 물류센터 공매: not well-formed (invalid token): line 1, column 252"
   },
   {
    "name": "수동 등록(경매·중개)",
@@ -290,22 +290,22 @@
    "is_new": false
   },
   {
-   "id": "news:CBREIM화성덕절리물류센터부지인수해3만평규모로직접개발",
+   "id": "news:감정가보다19싸게매입코람코리츠안양물류센터편입",
    "src": "뉴스",
-   "title": "CBRE IM, 화성 덕절리 물류센터 부지 인수해 3만평 규모로 직접 개발",
-   "addr": "화성",
+   "title": "\"감정가보다 19% 싸게 매입…\" 코람코리츠, 안양 물류센터 편입",
+   "addr": "",
    "sido": "",
-   "org": "코어비트",
+   "org": "파이낸셜뉴스",
    "status": "보도",
-   "date": "2026-11-11",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pcl95ZEMwTWMzSmF0X3FCcjdDN25mQkxGZGtqT1dRaFM1aGYwZWRyQjg0cFA2Ykd4Q2FXMXVxemVwcW54MjdOeFNsVVhGWXJB?oc=5",
-   "query": "물류센터 공매",
+   "date": "2026-10-27",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ucXp1MTcwZW9rY3ZOdmxPYWhoREc2NXlOQ2VhSmJxOC15bV9nYVRZRWJ1dDZsS1Bzbk92TlUzbDRNTnhITHRMUkpDUXpJTkFNYmowSmJsU2dBZw?oc=5",
+   "query": "물류센터 매각 우선협상",
    "cold": false,
-   "loc_tier": 1,
+   "loc_tier": null,
    "price_tier": null,
    "grade": "C",
-   "why": "상온/미확인 · 위치 1순위 · 금액 미상",
-   "first_seen": "2026-12-04 14:36",
+   "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
+   "first_seen": "2026-12-04 20:19",
    "is_new": true
   },
   {
@@ -325,7 +325,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-04 14:36",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:마이다스에셋운용김포대포물류센터인수",
@@ -344,7 +344,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-04 14:36",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:세빌스코리아JLL아레나스양지물류센터매각자문완료",
@@ -363,7 +363,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-04 14:36",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:음성금왕테크노밸리복합물류센터매물로캐피탈마켓그룹재정비한쿠시먼이매각자문SPI",
@@ -382,7 +382,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 2순위 · 금액 미상",
    "first_seen": "2026-12-04 14:36",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:이지스베스타스가매각하는이천대대리물류센터우협베인캐피탈과협업SPI",
@@ -401,7 +401,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 2순위 · 금액 미상",
    "first_seen": "2026-12-04 14:36",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:이지스자산운용베인캐피탈과평택여주물류센터인수추진",
@@ -420,7 +420,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 2순위 · 금액 미상",
    "first_seen": "2026-12-04 14:36",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "m-hoeeok",
@@ -462,7 +462,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-04 14:36",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:코람코라이프인프라리츠안양물류센터2700억에인수",
@@ -481,7 +481,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-04 14:36",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:코람코라이프인프라리츠유증없이안양물류센터2700억인수",
@@ -500,7 +500,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-04 14:36",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:투자자금회수나선LF물류센터2700억에매각",
@@ -519,7 +519,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-04 14:36",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:페블스톤AEW평택여주물류센터통매각이지스운용베인캐피탈우협선정",
@@ -538,7 +538,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 2순위 · 금액 미상",
    "first_seen": "2026-12-04 14:36",
-   "is_new": true
+   "is_new": false
   }
  ]
 }
