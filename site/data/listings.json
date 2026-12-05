@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 02:28",
+ "updated": "2026-12-05 12:54",
  "criteria": {
   "regions": [
    "경기",
@@ -143,7 +143,7 @@
    "name": "뉴스",
    "ok": true,
    "count": 13,
-   "message": ""
+   "message": "냉장 물류센터 매각: not well-formed (invalid token): line 1, column 252"
   },
   {
    "name": "수동 등록(경매·중개)",
@@ -325,7 +325,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 1순위 · 금액 미상",
    "first_seen": "2026-12-05 02:28",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:마스턴양주물류센터공매눈높이감정가43로낮춰",
