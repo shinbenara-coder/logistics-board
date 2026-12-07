@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 02:30",
+ "updated": "2026-12-07 12:50",
  "criteria": {
   "regions": [
    "경기",
@@ -142,7 +142,7 @@
   {
    "name": "뉴스",
    "ok": true,
-   "count": 12,
+   "count": 16,
    "message": ""
   },
   {
@@ -313,7 +313,7 @@
    "grade": "B",
    "why": "상온/미확인 · 위치 1순위 · 금액 2순위 · 규모 적정",
    "first_seen": "2026-12-07 02:30",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:감정가보다19싸게매입코람코리츠안양물류센터편입",
@@ -335,16 +335,54 @@
    "is_new": false
   },
   {
+   "id": "news:이슈분석코람코4분기물류센터115조원인수우량자산거래회복에도부실PF매각은난항",
+   "src": "뉴스",
+   "title": "[이슈분석] 코람코, 4분기 물류센터 1.15조원 인수…우량자산 거래 회복에도 부실 PF 매각은 난항",
+   "addr": "",
+   "sido": "",
+   "org": "https://www.thedailyeconomy.kr/",
+   "status": "보도",
+   "date": "2026-12-07",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzaWpsb0NjemJHWlM5NjdEZ3NkV1Npczk2RG9wTTdTOFNabmVMVFROb2xoTHhoS2d0UDhFdTRydEtsS0dONzM1UkNUM3R6dUtCaWFxLXB4NS05a0xqSWxTQkdhU3F4anBnckZIYXV1N0o?oc=5",
+   "query": "저온 물류센터 매각",
+   "cold": false,
+   "loc_tier": null,
+   "price_tier": null,
+   "grade": "C",
+   "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
+   "first_seen": "2026-12-07 12:50",
+   "is_new": true
+  },
+  {
+   "id": "news:공매로나온마스턴운용개발양주복합물류센터",
+   "src": "뉴스",
+   "title": "공매로 나온 마스턴운용 개발 양주복합물류센터",
+   "addr": "양주",
+   "sido": "",
+   "org": "코어비트",
+   "status": "보도",
+   "date": "2026-11-10",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xMmdQMzl1SmdQWlBjRXZzcTc0XzhxS2NuemtVQTlXX1pxZ1JpOG9nVWVqdHNMY29TRVJvbVNTc0dXVEd2b051b1F5VU8wck5J?oc=5",
+   "query": "물류센터 공매",
+   "cold": false,
+   "loc_tier": null,
+   "price_tier": null,
+   "grade": "C",
+   "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
+   "first_seen": "2026-12-07 12:50",
+   "is_new": true
+  },
+  {
    "id": "news:마스턴양주물류센터공매눈높이감정가43로낮춰",
    "src": "뉴스",
    "title": "마스턴, 양주 물류센터 공매…눈높이 감정가 43%로 낮춰",
    "addr": "양주",
    "sido": "",
-   "org": "블로그",
+   "org": "딜사이트",
    "status": "보도",
-   "date": "2026-11-08",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SeEp2OHB5THVnMG5ObDVRcVJEaHRsVkd6aWlaYS1LT2pUTFBoMmg5b1g0bjNFLTVfOV8tN1ZMcjBHcS1rQzVWRUxHQlVTdEUzZDhRRHlPb1NzQmpmNFZINVZtQXFQVjl5aVBZaS1pU3QwWm9kQlhnTDNIa3lPNjA?oc=5",
-   "query": "저온 물류센터 매각",
+   "date": "2026-11-06",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HNERwSzV3d1VBSkJmOEZsQjA5Y1N1M2NreFhLU01vTWNUT2czc2xwb0I2WEdIU25TOFFGTTltUzl6dDEtOFNuQmtQeTRzQmc?oc=5",
+   "query": "물류센터 공매",
    "cold": false,
    "loc_tier": null,
    "price_tier": null,
@@ -489,6 +527,44 @@
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-04 14:36",
    "is_new": false
+  },
+  {
+   "id": "news:코람코덕평물류센터2600억원에인수4분기115조투자",
+   "src": "뉴스",
+   "title": "코람코, 덕평물류센터 2600억원에 인수…4분기 1.15조 투자",
+   "addr": "",
+   "sido": "",
+   "org": "한국금융신문",
+   "status": "보도",
+   "date": "2026-12-07",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfZkRVVmttZVpsb2NQUFlyMzEzQXppSG1Va1dZUXJFVWVZdXZzQm8tZTQyZ2lnekVMVmhkdmZXdDFPbHNwYjZFcjIzeENTSDRsaU0yNWZtdGw0dUY2Y2ZVWmhMc2NuTm5hVUdybW5KM2RWM3lQZktCaVV2R28?oc=5",
+   "query": "물류센터 매각 우선협상",
+   "cold": false,
+   "loc_tier": null,
+   "price_tier": null,
+   "grade": "C",
+   "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
+   "first_seen": "2026-12-07 12:50",
+   "is_new": true
+  },
+  {
+   "id": "news:코람코롯데덕평물류센터2천622억인수우량자산선별투자",
+   "src": "뉴스",
+   "title": "코람코, 롯데 덕평 물류센터 2천622억 인수…우량 자산 선별 투자",
+   "addr": "",
+   "sido": "",
+   "org": "Dosya Haber",
+   "status": "보도",
+   "date": "2026-12-07",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UaXdJUTlZMVpsMlhiLU5vT0ZUMlZHdkVnbG9QN1Y0c2lIRW1SRGhQVEZ5YVY2QUxOYzhXN3pRMXhLWEg3UkVWZUdfM2VUSFhLWXloN19MSHpLcFcxZkJTejZVSkt5aG8?oc=5",
+   "query": "물류센터 경매",
+   "cold": false,
+   "loc_tier": null,
+   "price_tier": null,
+   "grade": "C",
+   "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
+   "first_seen": "2026-12-07 12:50",
+   "is_new": true
   },
   {
    "id": "news:코람코라이프인프라리츠안양물류센터2700억에인수",
