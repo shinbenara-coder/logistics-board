@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 12:50",
+ "updated": "2026-12-08 01:25",
  "criteria": {
   "regions": [
    "경기",
@@ -142,7 +142,7 @@
   {
    "name": "뉴스",
    "ok": true,
-   "count": 16,
+   "count": 18,
    "message": ""
   },
   {
@@ -335,6 +335,44 @@
    "is_new": false
   },
   {
+   "id": "news:저온물류센터다시보는글로벌큰손인천원창1580억에인수fn마켓워치",
+   "src": "뉴스",
+   "title": "'저온 물류센터' 다시 보는 글로벌 큰손…인천 원창 1580억에 인수 [fn마켓워치]",
+   "addr": "인천",
+   "sido": "",
+   "org": "파이낸셜뉴스",
+   "status": "보도",
+   "date": "2026-12-07",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82M0VIbzJNcEJoeHBBTmVZX2IwRlI3TndTRHlfWUttaUw4S2pPaGJucC1OaXBXR3Q3eU0weXNBaXFTYU1QMUFPOVJ3YWtyN2FTc1ZGZXJlSTlpZw?oc=5",
+   "query": "저온 물류센터 매각",
+   "cold": true,
+   "loc_tier": null,
+   "price_tier": null,
+   "grade": "C",
+   "why": "냉동·저온 · 위치 순위 밖 · 금액 미상",
+   "first_seen": "2026-12-08 01:25",
+   "is_new": true
+  },
+  {
+   "id": "news:짓는것보다사는게싸다코람코덕평물류센터2천600억인수",
+   "src": "뉴스",
+   "title": "'짓는 것보다 사는 게 싸다'…코람코,덕평 물류센터 2천600억 인수",
+   "addr": "",
+   "sido": "",
+   "org": "청년일보",
+   "status": "보도",
+   "date": "2026-12-07",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmdEJNMFNaNF9rbVZPX0lfYXNXeEVPRzdDRTYwNkpsRkszTnh6alhwOUxEcFJSMWZ3Y2dBdUVOMHVyUHlOWDZVOUJNT2F3MVVoQUJLOFdza0MwODBsUmg4Q3NsYkRwU2s?oc=5",
+   "query": "물류센터 매각 우선협상",
+   "cold": false,
+   "loc_tier": null,
+   "price_tier": null,
+   "grade": "C",
+   "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
+   "first_seen": "2026-12-08 01:25",
+   "is_new": true
+  },
+  {
    "id": "news:이슈분석코람코4분기물류센터115조원인수우량자산거래회복에도부실PF매각은난항",
    "src": "뉴스",
    "title": "[이슈분석] 코람코, 4분기 물류센터 1.15조원 인수…우량자산 거래 회복에도 부실 PF 매각은 난항",
@@ -351,7 +389,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-07 12:50",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:공매로나온마스턴운용개발양주복합물류센터",
@@ -370,7 +408,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-07 12:50",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:마스턴양주물류센터공매눈높이감정가43로낮춰",
@@ -401,7 +439,7 @@
    "status": "보도",
    "date": "2026-10-26",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBsNU1XREpMdGtDaHBCVGZpVDlQTklueS1nVWFMcTd1WVpSNVc5ak1EeUVMdjcyUXZQbGtLRHFHeXc3MlJyNlZtN3FCSElzaFU?oc=5",
-   "query": "저온 물류센터 매각",
+   "query": "물류센터 공매",
    "cold": false,
    "loc_tier": null,
    "price_tier": null,
@@ -409,6 +447,25 @@
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-04 14:36",
    "is_new": false
+  },
+  {
+   "id": "news:메이트플러스인천그레이트원창물류센터매각자문완료",
+   "src": "뉴스",
+   "title": "메이트플러스, 인천 ‘그레이트 원창 물류센터’ 매각 자문 완료",
+   "addr": "인천",
+   "sido": "",
+   "org": "물류신문",
+   "status": "보도",
+   "date": "2026-12-07",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkSVA5MGNvXzhBcDA5Umg4M3FtYzdydVFlZmZROUlLVnJhUVR4bU5ScVJFbzB4RjFCVDRLbDdCOVFCN1J6T2xLZ09rNHBtRVdfZFNOaTFUZUNtdG56aTBQeHJXQXZHanRKMEVz?oc=5",
+   "query": "저온 물류센터 매각",
+   "cold": false,
+   "loc_tier": null,
+   "price_tier": null,
+   "grade": "C",
+   "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
+   "first_seen": "2026-12-08 01:25",
+   "is_new": true
   },
   {
    "id": "news:세빌스코리아JLL아레나스양지물류센터매각자문완료",
@@ -430,25 +487,6 @@
    "is_new": false
   },
   {
-   "id": "news:음성금왕테크노밸리복합물류센터매물로캐피탈마켓그룹재정비한쿠시먼이매각자문SPI",
-   "src": "뉴스",
-   "title": "음성 금왕테크노밸리 복합물류센터 매물로, 캐피탈마켓그룹 재정비한 쿠시먼이 매각자문 - SPI",
-   "addr": "음성",
-   "sido": "",
-   "org": "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스",
-   "status": "보도",
-   "date": "2026-10-30",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WZm9XV0luYlNqSUhmcVlDQm8tRW9lUlpQNW1pangwXzdkUGhfRElVbEF2dGJ4YTBjME5DMi1CTzFmQTNUN2dGT1lRUGJCODBhTk11QnhxTDVTcmc?oc=5",
-   "query": "저온 물류센터 매각",
-   "cold": false,
-   "loc_tier": 2,
-   "price_tier": null,
-   "grade": "C",
-   "why": "상온/미확인 · 위치 2순위 · 금액 미상",
-   "first_seen": "2026-12-04 14:36",
-   "is_new": false
-  },
-  {
    "id": "news:이지스베스타스가매각하는이천대대리물류센터우협베인캐피탈과협업SPI",
    "src": "뉴스",
    "title": "이지스, 베스타스가 매각하는 ‘이천 대대리 물류센터’ 우협 .. 베인캐피탈과 협업 - SPI",
@@ -458,7 +496,7 @@
    "status": "보도",
    "date": "2026-11-26",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ybHBiODgyVEt5WHlKTzVjbGoyX3J3WFJBQndpa1BoNl9NWmRIY05RM2dscl9HN2dRbk9DTFVlRUF0Qko4c1ltdFJQZHBHb29xN0gwR2hIMnVtREk?oc=5",
-   "query": "저온 물류센터 매각",
+   "query": "물류센터 매각 우선협상",
    "cold": false,
    "loc_tier": 2,
    "price_tier": null,
@@ -529,41 +567,41 @@
    "is_new": false
   },
   {
-   "id": "news:코람코덕평물류센터2600억원에인수4분기115조투자",
+   "id": "news:인천그레이트원창물류센터1580억원에매각워버그핀커스투자",
    "src": "뉴스",
-   "title": "코람코, 덕평물류센터 2600억원에 인수…4분기 1.15조 투자",
-   "addr": "",
+   "title": "인천 그레이트 원창 물류센터 1580억원에 매각…워버그핀커스 투자",
+   "addr": "인천",
    "sido": "",
-   "org": "한국금융신문",
+   "org": "한국경제",
    "status": "보도",
    "date": "2026-12-07",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfZkRVVmttZVpsb2NQUFlyMzEzQXppSG1Va1dZUXJFVWVZdXZzQm8tZTQyZ2lnekVMVmhkdmZXdDFPbHNwYjZFcjIzeENTSDRsaU0yNWZtdGw0dUY2Y2ZVWmhMc2NuTm5hVUdybW5KM2RWM3lQZktCaVV2R28?oc=5",
-   "query": "물류센터 매각 우선협상",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Sa3k2UDhoTi1HOTI3LUZSSEZvWlZNd3l2MVNISER0MGlWUFZuY3FRbnFEYnlVdXRwOTNBcVRfMENSOWdFbmYtb3NhSkFVblhYaE50dnlmNU9oQQ?oc=5",
+   "query": "저온 물류센터 매각",
    "cold": false,
    "loc_tier": null,
    "price_tier": null,
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
-   "first_seen": "2026-12-07 12:50",
+   "first_seen": "2026-12-08 01:25",
    "is_new": true
   },
   {
-   "id": "news:코람코롯데덕평물류센터2천622억인수우량자산선별투자",
+   "id": "news:코람코롯데덕평물류센터2600억원에인수",
    "src": "뉴스",
-   "title": "코람코, 롯데 덕평 물류센터 2천622억 인수…우량 자산 선별 투자",
+   "title": "코람코, 롯데 덕평물류센터 2600억원에 인수",
    "addr": "",
    "sido": "",
-   "org": "Dosya Haber",
+   "org": "한국경제",
    "status": "보도",
    "date": "2026-12-07",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UaXdJUTlZMVpsMlhiLU5vT0ZUMlZHdkVnbG9QN1Y0c2lIRW1SRGhQVEZ5YVY2QUxOYzhXN3pRMXhLWEg3UkVWZUdfM2VUSFhLWXloN19MSHpLcFcxZkJTejZVSkt5aG8?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tb201dS1ndUFjSExXYUtwa1lhdHlhU2MyM0t5Z25meWNJRFItWFZkYS1HaHN1NXJoS0d3QmxiMF9nTG9wbU9BMEVKWXVrT0MzbzdSa2pHaENVdw?oc=5",
    "query": "물류센터 경매",
    "cold": false,
    "loc_tier": null,
    "price_tier": null,
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
-   "first_seen": "2026-12-07 12:50",
+   "first_seen": "2026-12-08 01:25",
    "is_new": true
   },
   {
