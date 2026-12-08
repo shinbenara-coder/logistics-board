@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 07:10",
+ "updated": "2026-12-08 16:55",
  "criteria": {
   "regions": [
    "경기",
@@ -382,7 +382,7 @@
    "status": "보도",
    "date": "2026-12-07",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzaWpsb0NjemJHWlM5NjdEZ3NkV1Npczk2RG9wTTdTOFNabmVMVFROb2xoTHhoS2d0UDhFdTRydEtsS0dONzM1UkNUM3R6dUtCaWFxLXB4NS05a0xqSWxTQkdhU3F4anBnckZIYXV1N0o?oc=5",
-   "query": "냉장 물류센터 매각",
+   "query": "저온 물류센터 매각",
    "cold": false,
    "loc_tier": null,
    "price_tier": null,
@@ -586,25 +586,6 @@
    "is_new": false
   },
   {
-   "id": "news:저온창고공실안고회생매각나선마스턴운용용인백암프레시판다",
-   "src": "뉴스",
-   "title": "저온창고 공실 안고 회생 매각 나선 마스턴운용…‘용인 백암프레시’ 판다",
-   "addr": "용인",
-   "sido": "",
-   "org": "딜북뉴스",
-   "status": "보도",
-   "date": "2026-12-07",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZEN4YzNOZnB5VVJ3bzEzS0dlUk03MUVsSnEwT2F5UmtIcDlCbkd3eEgtSmdJR3ZuNHZ5SnV0SExYWXFEanBFaHcteXNUMC1QLThrcVBINVVkdTdlMmRCSGtsTFk4WTRoMEVWSWdpd052WEp6aTRmXzllWENYb0tNUVdiTnZMNEN4eFI0Z0FGMHNSWVBaU2J2ZndfSVpoajNhMG9sQS1KLWVNdDdTTGVkeW1zRFA3eDNDU2xIWDdYWFUwUlZNNXc?oc=5",
-   "query": "저온 물류센터 매각",
-   "cold": true,
-   "loc_tier": 1,
-   "price_tier": null,
-   "grade": "C",
-   "why": "냉동·저온 · 위치 1순위 · 금액 미상",
-   "first_seen": "2026-12-08 07:10",
-   "is_new": true
-  },
-  {
    "id": "news:코람코롯데덕평물류센터2600억원에인수",
    "src": "뉴스",
    "title": "코람코, 롯데 덕평물류센터 2600억원에 인수",
@@ -678,6 +659,25 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-08 07:10",
+   "is_new": false
+  },
+  {
+   "id": "news:코람코자산신탁올해물류센터115조원매입지난해46배",
+   "src": "뉴스",
+   "title": "코람코자산신탁, 올해 물류센터 1.15조원 매입···지난해 4.6배",
+   "addr": "",
+   "sido": "",
+   "org": "증권경제신문",
+   "status": "보도",
+   "date": "2026-12-08",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2Sks2bC1JTG9faDFxaHlDbE5oUDNwcUVQZlBLZWl3MlFWdEZzU1doUFNCaWdMWnlwdThRWDVJMTZJbjViaTczU1NYSDlfRVVDWEwzVEVDSE1lM3lMbjBVdjh0MVdBbmhURHBKU0VnWDg1QdIBdkFVX3lxTFBZc1ZVeTFLM3dxbjhLSWsyRmlIbHY3ako3OW5mR3lPZ3ptTmF1LUFhYVVNN1NMc0ItR2FHZHhKWXA0UDc3cldIYTVLR0pNVFJ3Yk9jb01TT0JGMERBVUwxb0xmQ2hRbnN6UEJ1SktFbkdIRzNEWlE?oc=5",
+   "query": "물류센터 매각 우선협상",
+   "cold": false,
+   "loc_tier": null,
+   "price_tier": null,
+   "grade": "C",
+   "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
+   "first_seen": "2026-12-08 16:55",
    "is_new": true
   },
   {
