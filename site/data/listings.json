@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 16:14",
+ "updated": "2026-12-10 03:31",
  "criteria": {
   "regions": [
    "경기",
@@ -143,7 +143,7 @@
    "name": "뉴스",
    "ok": true,
    "count": 20,
-   "message": ""
+   "message": "냉장 물류센터 매각: not well-formed (invalid token): line 1, column 252"
   },
   {
    "name": "수동 등록(경매·중개)",
@@ -354,25 +354,6 @@
    "is_new": false
   },
   {
-   "id": "news:짓는것보다사는게싸다코람코덕평물류센터2천600억인수",
-   "src": "뉴스",
-   "title": "'짓는 것보다 사는 게 싸다'…코람코,덕평 물류센터 2천600억 인수",
-   "addr": "",
-   "sido": "",
-   "org": "청년일보",
-   "status": "보도",
-   "date": "2026-12-07",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmdEJNMFNaNF9rbVZPX0lfYXNXeEVPRzdDRTYwNkpsRkszTnh6alhwOUxEcFJSMWZ3Y2dBdUVOMHVyUHlOWDZVOUJNT2F3MVVoQUJLOFdza0MwODBsUmg4Q3NsYkRwU2s?oc=5",
-   "query": "물류센터 매각 우선협상",
-   "cold": false,
-   "loc_tier": null,
-   "price_tier": null,
-   "grade": "C",
-   "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
-   "first_seen": "2026-12-08 01:25",
-   "is_new": false
-  },
-  {
    "id": "news:이슈분석코람코4분기물류센터115조원인수우량자산거래회복에도부실PF매각은난항",
    "src": "뉴스",
    "title": "[이슈분석] 코람코, 4분기 물류센터 1.15조원 인수…우량자산 거래 회복에도 부실 PF 매각은 난항",
@@ -382,7 +363,7 @@
    "status": "보도",
    "date": "2026-12-07",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzaWpsb0NjemJHWlM5NjdEZ3NkV1Npczk2RG9wTTdTOFNabmVMVFROb2xoTHhoS2d0UDhFdTRydEtsS0dONzM1UkNUM3R6dUtCaWFxLXB4NS05a0xqSWxTQkdhU3F4anBnckZIYXV1N0o?oc=5",
-   "query": "냉장 물류센터 매각",
+   "query": "저온 물류센터 매각",
    "cold": false,
    "loc_tier": null,
    "price_tier": null,
@@ -584,6 +565,25 @@
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-08 01:25",
    "is_new": false
+  },
+  {
+   "id": "news:코람코2600억원규모롯데덕평물류센터인수",
+   "src": "뉴스",
+   "title": "코람코, 2600억원 규모 롯데 덕평 물류센터 인수",
+   "addr": "",
+   "sido": "",
+   "org": "매일경제",
+   "status": "보도",
+   "date": "2026-12-07",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMMnYwOE5TZEdzazFqSGlpTFpMUzE0a2FpN0ZPTWZvSVVhTmpNWDF4T2JqMXdkak9IOHBWZDhSTXBFbS1mMEg3NU5icDZvMFZwNkZhVWQ3U1I?oc=5",
+   "query": "물류센터 매각 우선협상",
+   "cold": false,
+   "loc_tier": null,
+   "price_tier": null,
+   "grade": "C",
+   "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
+   "first_seen": "2026-12-10 03:31",
+   "is_new": true
   },
   {
    "id": "news:코람코롯데덕평물류센터2600억원에인수",
