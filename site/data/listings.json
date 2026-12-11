@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 05:20",
+ "updated": "2026-12-11 11:04",
  "criteria": {
   "regions": [
    "경기",
@@ -135,15 +135,15 @@
  "status": [
   {
    "name": "온비드 공매",
-   "ok": true,
-   "count": 2,
-   "message": ""
+   "ok": false,
+   "count": 0,
+   "message": "0007/N p1: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B010003/OnbidRlstListSrvc2/getRlstCltrList2?serviceKey=dff342993d53b47121486e6c20644787717b947f4504c53ae8aeb1e11069e027&pageNo=1&numOfRows=500&resultType=json&prptDivCd=0007&pvctTrgtYn=N (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7a168cb6b380>, 'Connection to apis.data.go.kr timed out. (connect timeout=40)')); 0007/Y p1: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B010003/OnbidRlstListSrvc2/getRlstCltrList2?serviceKey=dff342993d53b47121486e6c20644787717b947f4504c53ae8aeb1e11069e027&pageNo=1&numOfRows=500&resultType=json&prptDivCd=0007&pvctTrgtYn=Y (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7a168cb6b200>, 'Connection to apis.data.go.kr timed out. (connect timeout=40)')); 0005/N p1: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B010003/OnbidRlstListSrvc2/getRlstCltrList2?serviceKey=dff342993d53b47121486e6c20644787717b947f4504c53ae8aeb1e11069e027&pageNo=1&numOfRows=500&resultType=json&prptDivCd=0005&pvctTrgtYn=N (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7a168cb852b0>, 'Connection to apis.data.go.kr timed out. (connect timeout=40)'))"
   },
   {
    "name": "뉴스",
    "ok": true,
-   "count": 14,
-   "message": "저온 물류센터 매각: not well-formed (invalid token): line 1, column 252"
+   "count": 17,
+   "message": ""
   },
   {
    "name": "수동 등록(경매·중개)",
@@ -220,32 +220,6 @@
    "is_new": false
   },
   {
-   "id": "onbid:2024-1000-078362",
-   "src": "온비드 공매",
-   "title": "인천광역시 서구 원창동 394-25 토지 및 지상 위 창고시설(냉동) 1개동",
-   "addr": "인천광역시 서해구 원창동",
-   "sido": "인천",
-   "usage": "산업용및기타특수용건물 > 창고시설",
-   "org": "신한자산신탁 주식회사",
-   "prpt": "기타일반재산",
-   "area_py": 8639,
-   "land_py": 2203,
-   "appraisal_eok": 1157.0,
-   "price_eok": 387.7,
-   "price_note": "최저입찰가(감정가의 34%)",
-   "fails": 23,
-   "status": "수의계약 가능(최종입찰 2026-09)",
-   "deadline": "2026-09-15 16:00",
-   "url": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?cltrScrnGrpCd=0001&cltrPrptDivCd=0005&onbidCltrno=1827054&onbidPbancNo=898897&pbctNo=10086460&pbctCdtnNo=6121977",
-   "cold": true,
-   "loc_tier": null,
-   "price_tier": 2,
-   "grade": "B",
-   "why": "냉동·저온 · 위치 순위 밖 · 금액 2순위 · 규모 적정",
-   "first_seen": "2026-10-23 16:59",
-   "is_new": false
-  },
-  {
    "id": "m-wongok",
    "src": "법원경매",
    "title": "안성 원곡 천덕산로 창고 2024타경4726",
@@ -290,32 +264,6 @@
    "is_new": false
   },
   {
-   "id": "onbid:2026-1000-058042",
-   "src": "온비드 공매",
-   "title": "경기도 용인시 처인구 원삼면 가재월리 420 창고시설",
-   "addr": "경기도 용인시 처인구 원삼면",
-   "sido": "경기",
-   "usage": "산업용및기타특수용건물 > 창고시설",
-   "org": "한국자산관리공사",
-   "prpt": "기타일반재산",
-   "area_py": 4798,
-   "land_py": 6053,
-   "appraisal_eok": 356.5,
-   "price_eok": 356.5,
-   "price_note": "최저입찰가(감정가의 100%)",
-   "fails": 3,
-   "status": "입찰준비중",
-   "deadline": "2026-12-15 17:00",
-   "url": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?cltrScrnGrpCd=0001&cltrPrptDivCd=0005&onbidCltrno=2072027&onbidPbancNo=917136&pbctNo=10126510&pbctCdtnNo=6308067",
-   "cold": false,
-   "loc_tier": 1,
-   "price_tier": 2,
-   "grade": "B",
-   "why": "상온/미확인 · 위치 1순위 · 금액 2순위 · 규모 적정",
-   "first_seen": "2026-12-07 02:30",
-   "is_new": false
-  },
-  {
    "id": "news:감정가보다19싸게매입코람코리츠안양물류센터편입",
    "src": "뉴스",
    "title": "\"감정가보다 19% 싸게 매입…\" 코람코리츠, 안양 물류센터 편입",
@@ -332,25 +280,25 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-11 05:20",
-   "is_new": true
+   "is_new": false
   },
   {
-   "id": "news:이슈분석코람코4분기물류센터115조원인수우량자산거래회복에도부실PF매각은난항",
+   "id": "news:저온물류센터다시보는글로벌큰손인천원창1580억에인수fn마켓워치",
    "src": "뉴스",
-   "title": "[이슈분석] 코람코, 4분기 물류센터 1.15조원 인수…우량자산 거래 회복에도 부실 PF 매각은 난항",
-   "addr": "",
+   "title": "'저온 물류센터' 다시 보는 글로벌 큰손…인천 원창 1580억에 인수 [fn마켓워치]",
+   "addr": "인천",
    "sido": "",
-   "org": "https://www.thedailyeconomy.kr/",
+   "org": "파이낸셜뉴스",
    "status": "보도",
    "date": "2026-12-07",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzaWpsb0NjemJHWlM5NjdEZ3NkV1Npczk2RG9wTTdTOFNabmVMVFROb2xoTHhoS2d0UDhFdTRydEtsS0dONzM1UkNUM3R6dUtCaWFxLXB4NS05a0xqSWxTQkdhU3F4anBnckZIYXV1N0o?oc=5",
-   "query": "냉장 물류센터 매각",
-   "cold": false,
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82M0VIbzJNcEJoeHBBTmVZX2IwRlI3TndTRHlfWUttaUw4S2pPaGJucC1OaXBXR3Q3eU0weXNBaXFTYU1QMUFPOVJ3YWtyN2FTc1ZGZXJlSTlpZw?oc=5",
+   "query": "저온 물류센터 매각",
+   "cold": true,
    "loc_tier": null,
    "price_tier": null,
    "grade": "C",
-   "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
-   "first_seen": "2026-12-11 05:20",
+   "why": "냉동·저온 · 위치 순위 밖 · 금액 미상",
+   "first_seen": "2026-12-11 11:04",
    "is_new": true
   },
   {
@@ -370,7 +318,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-11 05:20",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:마스턴양주물류센터공매눈높이감정가43로낮춰",
@@ -389,7 +337,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-11 05:20",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:마이다스에셋운용김포대포물류센터인수",
@@ -408,6 +356,25 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-11 05:20",
+   "is_new": false
+  },
+  {
+   "id": "news:메이트플러스인천그레이트원창물류센터매각자문완료",
+   "src": "뉴스",
+   "title": "메이트플러스, 인천 ‘그레이트 원창 물류센터’ 매각 자문 완료",
+   "addr": "인천",
+   "sido": "",
+   "org": "물류신문",
+   "status": "보도",
+   "date": "2026-12-07",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkSVA5MGNvXzhBcDA5Umg4M3FtYzdydVFlZmZROUlLVnJhUVR4bU5ScVJFbzB4RjFCVDRLbDdCOVFCN1J6T2xLZ09rNHBtRVdfZFNOaTFUZUNtdG56aTBQeHJXQXZHanRKMEVz?oc=5",
+   "query": "저온 물류센터 매각",
+   "cold": false,
+   "loc_tier": null,
+   "price_tier": null,
+   "grade": "C",
+   "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
+   "first_seen": "2026-12-11 11:04",
    "is_new": true
   },
   {
@@ -427,7 +394,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-11 05:20",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:이지스자산운용베인캐피탈과평택여주물류센터인수추진",
@@ -446,7 +413,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 2순위 · 금액 미상",
    "first_seen": "2026-12-11 05:20",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "m-hoeeok",
@@ -481,13 +448,51 @@
    "status": "보도",
    "date": "2026-10-28",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNDdxMFliSkI4dzZNRTFYdS13WG45S091a293OFgwbUswWF9PN1d4WTFmblNqcVZXcURvRmRSNWFYRl9Oa2NPXzJYdlZUR3Fkb2JSR0RpVEdMeHJkTjRTN2Q3M19pSzl1c25JeTB4Mmc3dFpJb0dIYU5FRkVQOTRvUE9TSTZidXPSAZsBQVVfeXFMT3ZacVVvUlhuSTlsaENGNTRGZmRyV0lmejl0NHVKcVl2bGVfVks1bFZpUFJjYm95eU1KMkYybjBrR2E3NTlJUTBqbExaSk1fbW1LNUhsbUtiNDNuRnVCM2Y4MC1aLW5CWHNZT2toYnhjYnhSOG9NQUMwNnExdEYtZWRXN3h1dlA2MWRQNnlVYjdrakNuQUNLVExJaFE?oc=5",
-   "query": "물류센터 공매",
+   "query": "저온 물류센터 매각",
    "cold": false,
    "loc_tier": null,
    "price_tier": null,
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-11 05:20",
+   "is_new": false
+  },
+  {
+   "id": "news:인천그레이트원창물류센터1580억원에매각워버그핀커스투자",
+   "src": "뉴스",
+   "title": "인천 그레이트 원창 물류센터 1580억원에 매각…워버그핀커스 투자",
+   "addr": "인천",
+   "sido": "",
+   "org": "한국경제",
+   "status": "보도",
+   "date": "2026-12-07",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Sa3k2UDhoTi1HOTI3LUZSSEZvWlZNd3l2MVNISER0MGlWUFZuY3FRbnFEYnlVdXRwOTNBcVRfMENSOWdFbmYtb3NhSkFVblhYaE50dnlmNU9oQQ?oc=5",
+   "query": "저온 물류센터 매각",
+   "cold": false,
+   "loc_tier": null,
+   "price_tier": null,
+   "grade": "C",
+   "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
+   "first_seen": "2026-12-11 11:04",
+   "is_new": true
+  },
+  {
+   "id": "news:저온창고공실안고회생매각나선마스턴운용용인백암프레시판다",
+   "src": "뉴스",
+   "title": "저온창고 공실 안고 회생 매각 나선 마스턴운용…‘용인 백암프레시’ 판다",
+   "addr": "용인",
+   "sido": "",
+   "org": "딜북뉴스",
+   "status": "보도",
+   "date": "2026-12-07",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcVExX2huLVlqcFVvbW5qU3paVEQ5UUFsVWdrcVdkRERZOWZ6ZGNPMkhkMW5QUzBjTnRtWU1zTFB1c285cUlFNTFzd2NsZzhSSDc4dm01N1g1b2RnVXJKZWRPRzlrVnFScXVMaDRYamdFdmZZODl1R1pDa013TGdHY2xYemZOOHFuNlFINWxuR1lJWWpjZTh6SjdYVk9Vd2F1aXpGR1ZHeWhHNmpQcElYZ0Myc0wxeXhGRnc?oc=5",
+   "query": "저온 물류센터 매각",
+   "cold": true,
+   "loc_tier": 1,
+   "price_tier": null,
+   "grade": "C",
+   "why": "냉동·저온 · 위치 1순위 · 금액 미상",
+   "first_seen": "2026-12-11 11:04",
    "is_new": true
   },
   {
@@ -507,7 +512,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-11 05:20",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:코람코라이프인프라리츠안양물류센터2700억에인수",
@@ -526,7 +531,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-11 05:20",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:코람코라이프인프라리츠유증없이안양물류센터2700억인수",
@@ -545,7 +550,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-11 05:20",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:코람코자산신탁올해물류센터115조원매입지난해46배",
@@ -564,7 +569,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-11 05:20",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:투자자금회수나선LF물류센터2700억에매각",
@@ -583,7 +588,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-11 05:20",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:페블스톤AEW평택여주물류센터통매각이지스운용베인캐피탈우협선정",
@@ -602,7 +607,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 2순위 · 금액 미상",
    "first_seen": "2026-12-11 05:20",
-   "is_new": true
+   "is_new": false
   }
  ]
 }
