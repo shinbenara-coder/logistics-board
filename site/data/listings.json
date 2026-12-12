@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 21:00",
+ "updated": "2026-12-13 05:13",
  "criteria": {
   "regions": [
    "경기",
@@ -135,15 +135,15 @@
  "status": [
   {
    "name": "온비드 공매",
-   "ok": true,
-   "count": 2,
-   "message": ""
+   "ok": false,
+   "count": 0,
+   "message": "0007/N p1: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B010003/OnbidRlstListSrvc2/getRlstCltrList2?serviceKey=dff342993d53b47121486e6c20644787717b947f4504c53ae8aeb1e11069e027&pageNo=1&numOfRows=500&resultType=json&prptDivCd=0007&pvctTrgtYn=N (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7d08b1173aa0>, 'Connection to apis.data.go.kr timed out. (connect timeout=40)')); 0007/Y p1: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B010003/OnbidRlstListSrvc2/getRlstCltrList2?serviceKey=dff342993d53b47121486e6c20644787717b947f4504c53ae8aeb1e11069e027&pageNo=1&numOfRows=500&resultType=json&prptDivCd=0007&pvctTrgtYn=Y (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7d08b11730b0>, 'Connection to apis.data.go.kr timed out. (connect timeout=40)')); 0005/N p1: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B010003/OnbidRlstListSrvc2/getRlstCltrList2?serviceKey=dff342993d53b47121486e6c20644787717b947f4504c53ae8aeb1e11069e027&pageNo=1&numOfRows=500&resultType=json&prptDivCd=0005&pvctTrgtYn=N (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7d08b118d670>, 'Connection to apis.data.go.kr timed out. (connect timeout=40)'))"
   },
   {
    "name": "뉴스",
    "ok": true,
-   "count": 11,
-   "message": "물류센터 공매: not well-formed (invalid token): line 1, column 252"
+   "count": 12,
+   "message": ""
   },
   {
    "name": "수동 등록(경매·중개)",
@@ -220,32 +220,6 @@
    "is_new": false
   },
   {
-   "id": "onbid:2024-1000-078362",
-   "src": "온비드 공매",
-   "title": "인천광역시 서구 원창동 394-25 토지 및 지상 위 창고시설(냉동) 1개동",
-   "addr": "인천광역시 서해구 원창동",
-   "sido": "인천",
-   "usage": "산업용및기타특수용건물 > 창고시설",
-   "org": "신한자산신탁 주식회사",
-   "prpt": "기타일반재산",
-   "area_py": 8639,
-   "land_py": 2203,
-   "appraisal_eok": 1157.0,
-   "price_eok": 387.7,
-   "price_note": "최저입찰가(감정가의 34%)",
-   "fails": 23,
-   "status": "수의계약 가능(최종입찰 2026-09)",
-   "deadline": "2026-09-15 16:00",
-   "url": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?cltrScrnGrpCd=0001&cltrPrptDivCd=0005&onbidCltrno=1827054&onbidPbancNo=898897&pbctNo=10086460&pbctCdtnNo=6121977",
-   "cold": true,
-   "loc_tier": null,
-   "price_tier": 2,
-   "grade": "B",
-   "why": "냉동·저온 · 위치 순위 밖 · 금액 2순위 · 규모 적정",
-   "first_seen": "2026-12-11 20:49",
-   "is_new": false
-  },
-  {
    "id": "m-wongok",
    "src": "법원경매",
    "title": "안성 원곡 천덕산로 창고 2024타경4726",
@@ -290,30 +264,23 @@
    "is_new": false
   },
   {
-   "id": "onbid:2026-1000-058042",
-   "src": "온비드 공매",
-   "title": "경기도 용인시 처인구 원삼면 가재월리 420 창고시설",
-   "addr": "경기도 용인시 처인구 원삼면",
-   "sido": "경기",
-   "usage": "산업용및기타특수용건물 > 창고시설",
-   "org": "한국자산관리공사",
-   "prpt": "기타일반재산",
-   "area_py": 4798,
-   "land_py": 6053,
-   "appraisal_eok": 356.5,
-   "price_eok": 356.5,
-   "price_note": "최저입찰가(감정가의 100%)",
-   "fails": 3,
-   "status": "입찰준비중",
-   "deadline": "2026-12-15 17:00",
-   "url": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?cltrScrnGrpCd=0001&cltrPrptDivCd=0005&onbidCltrno=2072027&onbidPbancNo=917136&pbctNo=10126510&pbctCdtnNo=6308067",
+   "id": "news:공매로나온마스턴운용개발양주복합물류센터",
+   "src": "뉴스",
+   "title": "공매로 나온 마스턴운용 개발 양주복합물류센터",
+   "addr": "양주",
+   "sido": "",
+   "org": "코어비트",
+   "status": "보도",
+   "date": "2026-11-10",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xMmdQMzl1SmdQWlBjRXZzcTc0XzhxS2NuemtVQTlXX1pxZ1JpOG9nVWVqdHNMY29TRVJvbVNTc0dXVEd2b051b1F5VU8wck5J?oc=5",
+   "query": "물류센터 공매",
    "cold": false,
-   "loc_tier": 1,
-   "price_tier": 2,
-   "grade": "B",
-   "why": "상온/미확인 · 위치 1순위 · 금액 2순위 · 규모 적정",
-   "first_seen": "2026-12-11 20:49",
-   "is_new": false
+   "loc_tier": null,
+   "price_tier": null,
+   "grade": "C",
+   "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
+   "first_seen": "2026-12-13 05:13",
+   "is_new": true
   },
   {
    "id": "news:마스턴양주물류센터공매눈높이감정가43로낮춰",
@@ -538,7 +505,7 @@
    "status": "보도",
    "date": "2026-11-10",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNREtDX2dkeUMzclpXN2twbGIyU1lsaUdOcnlGOWxSdUl0VURvWHZMREZyQVYxc0ZlSThEVUtxMjRlMV84NDRfV2V4NUJNNkcxTzhGcVl4bVZLV3V6UlUwVFhjcVRfOU5RM3dJOHJGLVAtYWtYdkd6cHl1UGdMcjU4alAwOTFvZ0HSAZsBQVVfeXFMTmpNVGZXQ3pvR21EUVFGMzBIV21MTDdnSUREenNRM3p1YWZxYUhWelBLTjBLSXhIMmhqQ2RSaDdSdkdhYVVmbXkyY0MtaVdUOVhYOEhHb1J5MmJfZXNyT2tIWmJBVlRBLWdSc19sdnlsRmYtdDZlcENIdzlSbkFGT1NiYVdmSGtYQXNteVJnSkJIa0lDNHV1NXQybE0?oc=5",
-   "query": "저온 물류센터 매각",
+   "query": "물류센터 매각 우선협상",
    "cold": false,
    "loc_tier": 2,
    "price_tier": null,
