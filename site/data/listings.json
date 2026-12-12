@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 10:57",
+ "updated": "2026-12-12 21:00",
  "criteria": {
   "regions": [
    "경기",
@@ -142,8 +142,8 @@
   {
    "name": "뉴스",
    "ok": true,
-   "count": 13,
-   "message": ""
+   "count": 11,
+   "message": "물류센터 공매: not well-formed (invalid token): line 1, column 252"
   },
   {
    "name": "수동 등록(경매·중개)",
@@ -316,25 +316,6 @@
    "is_new": false
   },
   {
-   "id": "news:공매로나온마스턴운용개발양주복합물류센터",
-   "src": "뉴스",
-   "title": "공매로 나온 마스턴운용 개발 양주복합물류센터",
-   "addr": "양주",
-   "sido": "",
-   "org": "코어비트",
-   "status": "보도",
-   "date": "2026-11-10",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xMmdQMzl1SmdQWlBjRXZzcTc0XzhxS2NuemtVQTlXX1pxZ1JpOG9nVWVqdHNMY29TRVJvbVNTc0dXVEd2b051b1F5VU8wck5J?oc=5",
-   "query": "물류센터 공매",
-   "cold": false,
-   "loc_tier": null,
-   "price_tier": null,
-   "grade": "C",
-   "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
-   "first_seen": "2026-12-12 10:57",
-   "is_new": true
-  },
-  {
    "id": "news:마스턴양주물류센터공매눈높이감정가43로낮춰",
    "src": "뉴스",
    "title": "마스턴, 양주 물류센터 공매…눈높이 감정가 43%로 낮춰",
@@ -351,7 +332,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-12 10:57",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:메이트플러스인천그레이트원창물류센터매각자문완료",
@@ -370,7 +351,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-12 10:57",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:세빌스코리아JLL아레나스양지물류센터매각자문완료",
@@ -389,7 +370,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-12 10:57",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:음성금왕테크노밸리복합물류센터매물로캐피탈마켓그룹재정비한쿠시먼이매각자문SPI",
@@ -408,7 +389,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 2순위 · 금액 미상",
    "first_seen": "2026-12-12 10:57",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:이지스자산운용베인캐피탈과평택여주물류센터인수추진",
@@ -427,7 +408,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 2순위 · 금액 미상",
    "first_seen": "2026-12-12 10:57",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "m-hoeeok",
@@ -453,25 +434,6 @@
    "is_new": false
   },
   {
-   "id": "news:이커머스물류경쟁격화쿠팡야탑물류센터사실상인수",
-   "src": "뉴스",
-   "title": "이커머스 물류 경쟁 격화… 쿠팡, 야탑 물류센터 사실상 인수",
-   "addr": "",
-   "sido": "",
-   "org": "Chosunbiz",
-   "status": "보도",
-   "date": "2026-10-28",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNDdxMFliSkI4dzZNRTFYdS13WG45S091a293OFgwbUswWF9PN1d4WTFmblNqcVZXcURvRmRSNWFYRl9Oa2NPXzJYdlZUR3Fkb2JSR0RpVEdMeHJkTjRTN2Q3M19pSzl1c25JeTB4Mmc3dFpJb0dIYU5FRkVQOTRvUE9TSTZidXPSAZsBQVVfeXFMT3ZacVVvUlhuSTlsaENGNTRGZmRyV0lmejl0NHVKcVl2bGVfVks1bFZpUFJjYm95eU1KMkYybjBrR2E3NTlJUTBqbExaSk1fbW1LNUhsbUtiNDNuRnVCM2Y4MC1aLW5CWHNZT2toYnhjYnhSOG9NQUMwNnExdEYtZWRXN3h1dlA2MWRQNnlVYjdrakNuQUNLVExJaFE?oc=5",
-   "query": "저온 물류센터 매각",
-   "cold": false,
-   "loc_tier": null,
-   "price_tier": null,
-   "grade": "C",
-   "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
-   "first_seen": "2026-12-12 10:57",
-   "is_new": true
-  },
-  {
    "id": "news:인천그레이트원창물류센터1580억원에매각워버그핀커스투자",
    "src": "뉴스",
    "title": "인천 그레이트 원창 물류센터 1580억원에 매각…워버그핀커스 투자",
@@ -488,7 +450,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-12 10:57",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:코람코덕평물류센터인수4분기에만12조물류자산확보",
@@ -507,7 +469,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-12 10:57",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:코람코롯데덕평물류센터2600억원에인수",
@@ -526,7 +488,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-12 10:57",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:코람코자산신탁올해물류센터115조원매입지난해46배",
@@ -545,7 +507,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-12 10:57",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:투자자금회수나선LF물류센터2700억에매각",
@@ -564,7 +526,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-12 10:57",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:페블스톤AEW평택여주물류센터통매각이지스운용베인캐피탈우협선정",
@@ -576,14 +538,14 @@
    "status": "보도",
    "date": "2026-11-10",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNREtDX2dkeUMzclpXN2twbGIyU1lsaUdOcnlGOWxSdUl0VURvWHZMREZyQVYxc0ZlSThEVUtxMjRlMV84NDRfV2V4NUJNNkcxTzhGcVl4bVZLV3V6UlUwVFhjcVRfOU5RM3dJOHJGLVAtYWtYdkd6cHl1UGdMcjU4alAwOTFvZ0HSAZsBQVVfeXFMTmpNVGZXQ3pvR21EUVFGMzBIV21MTDdnSUREenNRM3p1YWZxYUhWelBLTjBLSXhIMmhqQ2RSaDdSdkdhYVVmbXkyY0MtaVdUOVhYOEhHb1J5MmJfZXNyT2tIWmJBVlRBLWdSc19sdnlsRmYtdDZlcENIdzlSbkFGT1NiYVdmSGtYQXNteVJnSkJIa0lDNHV1NXQybE0?oc=5",
-   "query": "물류센터 매각 우선협상",
+   "query": "저온 물류센터 매각",
    "cold": false,
    "loc_tier": 2,
    "price_tier": null,
    "grade": "C",
    "why": "상온/미확인 · 위치 2순위 · 금액 미상",
    "first_seen": "2026-12-12 10:57",
-   "is_new": true
+   "is_new": false
   }
  ]
 }
