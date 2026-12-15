@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 06:43",
+ "updated": "2026-12-15 14:45",
  "criteria": {
   "regions": [
    "경기",
@@ -137,12 +137,12 @@
    "name": "온비드 공매",
    "ok": true,
    "count": 1,
-   "message": "0005/N p1: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Read timed out. (read timeout=40); 0010/N p1: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+   "message": "0005/N p26: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Read timed out. (read timeout=40); 0005/Y p23: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')); 0010/Y p6: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Read timed out. (read timeout=40)"
   },
   {
    "name": "뉴스",
    "ok": true,
-   "count": 11,
+   "count": 10,
    "message": ""
   },
   {
@@ -306,7 +306,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-15 06:43",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:마스턴양주물류센터공매눈높이감정가43로낮춰",
@@ -325,7 +325,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-15 06:43",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:세빌스코리아JLL아레나스양지물류센터매각자문완료",
@@ -344,7 +344,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-15 06:43",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:이지스자산운용베인캐피탈과평택여주물류센터인수추진",
@@ -363,7 +363,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 2순위 · 금액 미상",
    "first_seen": "2026-12-15 06:43",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "m-hoeeok",
@@ -389,25 +389,6 @@
    "is_new": false
   },
   {
-   "id": "news:인천그레이트원창물류센터1580억원에매각워버그핀커스투자",
-   "src": "뉴스",
-   "title": "인천 그레이트 원창 물류센터 1580억원에 매각…워버그핀커스 투자",
-   "addr": "인천",
-   "sido": "",
-   "org": "한국경제",
-   "status": "보도",
-   "date": "2026-12-07",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Sa3k2UDhoTi1HOTI3LUZSSEZvWlZNd3l2MVNISER0MGlWUFZuY3FRbnFEYnlVdXRwOTNBcVRfMENSOWdFbmYtb3NhSkFVblhYaE50dnlmNU9oQQ?oc=5",
-   "query": "저온 물류센터 매각",
-   "cold": false,
-   "loc_tier": null,
-   "price_tier": null,
-   "grade": "C",
-   "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
-   "first_seen": "2026-12-15 06:43",
-   "is_new": true
-  },
-  {
    "id": "news:코람코2600억원규모롯데덕평물류센터인수",
    "src": "뉴스",
    "title": "코람코, 2600억원 규모 롯데 덕평 물류센터 인수",
@@ -424,7 +405,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-15 06:43",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:코람코덕평물류센터인수4분기에만12조물류자산확보",
@@ -443,7 +424,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-15 06:43",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:코람코롯데덕평물류센터2600억원에인수",
@@ -462,7 +443,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-15 06:43",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:코람코자산신탁올해물류센터115조원매입지난해46배",
@@ -481,7 +462,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-15 06:43",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:투자자금회수나선LF물류센터2700억에매각",
@@ -500,7 +481,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-15 06:43",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:페블스톤AEW평택여주물류센터통매각이지스운용베인캐피탈우협선정",
@@ -519,7 +500,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 2순위 · 금액 미상",
    "first_seen": "2026-12-15 06:43",
-   "is_new": true
+   "is_new": false
   }
  ]
 }
