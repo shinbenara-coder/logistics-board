@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 14:45",
+ "updated": "2026-12-16 01:16",
  "criteria": {
   "regions": [
    "경기",
@@ -137,12 +137,12 @@
    "name": "온비드 공매",
    "ok": true,
    "count": 1,
-   "message": "0005/N p26: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Read timed out. (read timeout=40); 0005/Y p23: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')); 0010/Y p6: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Read timed out. (read timeout=40)"
+   "message": "0007/N p22: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Read timed out. (read timeout=40); 0005/N p18: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Read timed out. (read timeout=40)"
   },
   {
    "name": "뉴스",
    "ok": true,
-   "count": 10,
+   "count": 13,
    "message": ""
   },
   {
@@ -290,6 +290,25 @@
    "is_new": false
   },
   {
+   "id": "news:용인국제물류40퍼시픽투자운용선매입표류에리츠편입안갯속",
+   "src": "뉴스",
+   "title": "[용인 국제물류 4.0] 퍼시픽투자운용, 선매입 표류에 리츠 편입 '안갯속'",
+   "addr": "용인",
+   "sido": "",
+   "org": "DealSite경제TV",
+   "status": "보도",
+   "date": "2026-11-20",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ISm1qRklFM1JyTW11Z0ZfMXRTcjhrdzI3QjcxTmdpRDBUQ0R1VTJNRjh2TmtOLVVlSWFmTDlldl9JZDcwREpiVzJSTWJBc0R3bmRiTXV3?oc=5",
+   "query": "물류센터 매각 우선협상",
+   "cold": false,
+   "loc_tier": 1,
+   "price_tier": null,
+   "grade": "C",
+   "why": "상온/미확인 · 위치 1순위 · 금액 미상",
+   "first_seen": "2026-12-16 01:16",
+   "is_new": true
+  },
+  {
    "id": "news:공매로나온마스턴운용개발양주복합물류센터",
    "src": "뉴스",
    "title": "공매로 나온 마스턴운용 개발 양주복합물류센터",
@@ -309,15 +328,53 @@
    "is_new": false
   },
   {
+   "id": "news:구리농수산물공사겨울철새벽경매물류차질막는다",
+   "src": "뉴스",
+   "title": "구리농수산물공사, \"겨울철 새벽 경매·물류 차질 막는다\"",
+   "addr": "",
+   "sido": "",
+   "org": "비즈월드",
+   "status": "보도",
+   "date": "2026-12-14",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sOWYtZFo5YUM0d1NwM2hvVWk4TDIyNHFocm5DbzZMbkNPTE9yWWhwZWdmSGZ2VWhMeTR6YWJpYnJ2WmhhTUw2WGVVb2ZYbDFBcWNxMU9GS3p0MkVpb2lzTks5R1FESTBlNVR3?oc=5",
+   "query": "물류센터 경매",
+   "cold": false,
+   "loc_tier": null,
+   "price_tier": null,
+   "grade": "C",
+   "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
+   "first_seen": "2026-12-16 01:16",
+   "is_new": true
+  },
+  {
+   "id": "news:남양물류센터매각한하인즈수익자동일한일죽물류센터매각자문사에세빌스SPI",
+   "src": "뉴스",
+   "title": "남양 물류센터 매각한 하인즈, 수익자 동일한 '일죽 물류센터' 매각자문사에 세빌스 - SPI",
+   "addr": "",
+   "sido": "",
+   "org": "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스",
+   "status": "보도",
+   "date": "2026-11-27",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WN05PUzhqRk5yUFJJMUNjR3lFQzQ2TlkzdnpRR0pQekM1ckt3ZTJ0ZFczb1VFQVc2Ymk5UEUxMEpENVAtYk1ZT3luOGh1SVJLZ2JTNmZpZnpqT2M?oc=5",
+   "query": "저온 물류센터 매각",
+   "cold": false,
+   "loc_tier": null,
+   "price_tier": null,
+   "grade": "C",
+   "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
+   "first_seen": "2026-12-16 01:16",
+   "is_new": true
+  },
+  {
    "id": "news:마스턴양주물류센터공매눈높이감정가43로낮춰",
    "src": "뉴스",
    "title": "마스턴, 양주 물류센터 공매…눈높이 감정가 43%로 낮춰",
    "addr": "양주",
    "sido": "",
-   "org": "딜사이트",
+   "org": "블로그",
    "status": "보도",
-   "date": "2026-11-06",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HNERwSzV3d1VBSkJmOEZsQjA5Y1N1M2NreFhLU01vTWNUT2czc2xwb0I2WEdIU25TOFFGTTltUzl6dDEtOFNuQmtQeTRzQmc?oc=5",
+   "date": "2026-11-08",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SeEp2OHB5THVnMG5ObDVRcVJEaHRsVkd6aWlaYS1LT2pUTFBoMmg5b1g0bjNFLTVfOV8tN1ZMcjBHcS1rQzVWRUxHQlVTdEUzZDhRRHlPb1NzQmpmNFZINVZtQXFQVjl5aVBZaS1pU3QwWm9kQlhnTDNIa3lPNjA?oc=5",
    "query": "저온 물류센터 매각",
    "cold": false,
    "loc_tier": null,
