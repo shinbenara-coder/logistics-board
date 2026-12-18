@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 19:50",
+ "updated": "2026-12-19 00:26",
  "criteria": {
   "regions": [
    "경기",
@@ -137,7 +137,7 @@
    "name": "온비드 공매",
    "ok": true,
    "count": 2,
-   "message": "0007/N p7: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Read timed out. (read timeout=40); 0005/N p21: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+   "message": ""
   },
   {
    "name": "뉴스",
@@ -243,7 +243,7 @@
    "grade": "B",
    "why": "냉동·저온 · 위치 순위 밖 · 금액 2순위 · 규모 적정",
    "first_seen": "2026-12-18 19:50",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "m-wongok",
@@ -351,7 +351,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-18 19:50",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:경기이천신갈리16만평신축물류센터공매로나와",
