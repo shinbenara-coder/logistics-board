@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 23:45",
+ "updated": "2026-12-20 10:29",
  "criteria": {
   "regions": [
    "경기",
@@ -136,8 +136,8 @@
   {
    "name": "온비드 공매",
    "ok": true,
-   "count": 2,
-   "message": "0007/N p15: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+   "count": 1,
+   "message": "0007/N p10: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')); 0005/N p4: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Read timed out. (read timeout=40); 0005/Y p4: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
   },
   {
    "name": "뉴스",
@@ -220,32 +220,6 @@
    "is_new": false
   },
   {
-   "id": "onbid:2024-1000-078362",
-   "src": "온비드 공매",
-   "title": "인천광역시 서구 원창동 394-25 토지 및 지상 위 창고시설(냉동) 1개동",
-   "addr": "인천광역시 서해구 원창동",
-   "sido": "인천",
-   "usage": "산업용및기타특수용건물 > 창고시설",
-   "org": "신한자산신탁 주식회사",
-   "prpt": "기타일반재산",
-   "area_py": 8639,
-   "land_py": 2203,
-   "appraisal_eok": 1157.0,
-   "price_eok": 387.7,
-   "price_note": "최저입찰가(감정가의 34%)",
-   "fails": 23,
-   "status": "수의계약 가능(최종입찰 2026-09)",
-   "deadline": "2026-09-15 16:00",
-   "url": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?cltrScrnGrpCd=0001&cltrPrptDivCd=0005&onbidCltrno=1827054&onbidPbancNo=898897&pbctNo=10086460&pbctCdtnNo=6121977",
-   "cold": true,
-   "loc_tier": null,
-   "price_tier": 2,
-   "grade": "B",
-   "why": "냉동·저온 · 위치 순위 밖 · 금액 2순위 · 규모 적정",
-   "first_seen": "2026-12-19 23:45",
-   "is_new": true
-  },
-  {
    "id": "m-wongok",
    "src": "법원경매",
    "title": "안성 원곡 천덕산로 창고 2024타경4726",
@@ -313,7 +287,7 @@
    "grade": "B",
    "why": "상온/미확인 · 위치 1순위 · 금액 2순위 · 규모 적정",
    "first_seen": "2026-12-19 23:45",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:짓는것보다사는게싸다코람코덕평물류센터2천600억인수",
@@ -468,6 +442,25 @@
    "is_new": false
   },
   {
+   "id": "news:세빌스코리아JLL코리아아레나스양지물류센터매각자문완료",
+   "src": "뉴스",
+   "title": "세빌스코리아·JLL코리아, '아레나스 양지 물류센터' 매각자문 완료",
+   "addr": "",
+   "sido": "",
+   "org": "부산파이낸셜뉴스",
+   "status": "보도",
+   "date": "2026-11-26",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1BMVNveDl3YXdRdDZ4ZWlPSU0zbjNZSVJfdl85Z1pycVJSb0dqa2g5QkJLNWxIdFg2aTcwcUMwRnR6VmlNNFZsOUlTUFZ0aGpQbUZBMmlYZGh6Q3E0?oc=5",
+   "query": "물류센터 경매",
+   "cold": false,
+   "loc_tier": null,
+   "price_tier": null,
+   "grade": "C",
+   "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
+   "first_seen": "2026-12-20 10:29",
+   "is_new": true
+  },
+  {
    "id": "news:이지스자산운용베인캐피탈과평택여주물류센터인수추진",
    "src": "뉴스",
    "title": "이지스자산운용, 베인캐피탈과 평택·여주 물류센터 인수 추진",
@@ -507,25 +500,6 @@
    "grade": "C",
    "why": "냉동·저온 · 위치 2순위 · 금액 1순위 · 규모 범위 밖 · 금액대 밖",
    "first_seen": "2026-10-23 16:25",
-   "is_new": false
-  },
-  {
-   "id": "news:인천그레이트원창물류센터1580억원에매각워버그핀커스투자",
-   "src": "뉴스",
-   "title": "인천 그레이트 원창 물류센터 1580억원에 매각…워버그핀커스 투자",
-   "addr": "인천",
-   "sido": "",
-   "org": "한국경제",
-   "status": "보도",
-   "date": "2026-12-07",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Sa3k2UDhoTi1HOTI3LUZSSEZvWlZNd3l2MVNISER0MGlWUFZuY3FRbnFEYnlVdXRwOTNBcVRfMENSOWdFbmYtb3NhSkFVblhYaE50dnlmNU9oQQ?oc=5",
-   "query": "저온 물류센터 매각",
-   "cold": false,
-   "loc_tier": null,
-   "price_tier": null,
-   "grade": "C",
-   "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
-   "first_seen": "2026-12-16 09:47",
    "is_new": false
   },
   {
