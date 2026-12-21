@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 10:37",
+ "updated": "2026-12-21 21:24",
  "criteria": {
   "regions": [
    "경기",
@@ -136,13 +136,13 @@
   {
    "name": "온비드 공매",
    "ok": true,
-   "count": 1,
-   "message": "0007/N p9: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')); 0005/Y p6: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')); 0010/Y p7: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Read timed out. (read timeout=40)"
+   "count": 2,
+   "message": "0005/N p16: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')); 0002/N p2: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
   },
   {
    "name": "뉴스",
    "ok": true,
-   "count": 17,
+   "count": 16,
    "message": ""
   },
   {
@@ -220,6 +220,32 @@
    "is_new": false
   },
   {
+   "id": "onbid:2024-1000-078362",
+   "src": "온비드 공매",
+   "title": "인천광역시 서구 원창동 394-25 토지 및 지상 위 창고시설(냉동) 1개동",
+   "addr": "인천광역시 서해구 원창동",
+   "sido": "인천",
+   "usage": "산업용및기타특수용건물 > 창고시설",
+   "org": "신한자산신탁 주식회사",
+   "prpt": "기타일반재산",
+   "area_py": 8639,
+   "land_py": 2203,
+   "appraisal_eok": 1157.0,
+   "price_eok": 387.7,
+   "price_note": "최저입찰가(감정가의 34%)",
+   "fails": 23,
+   "status": "수의계약 가능(최종입찰 2026-09)",
+   "deadline": "2026-09-15 16:00",
+   "url": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?cltrScrnGrpCd=0001&cltrPrptDivCd=0005&onbidCltrno=1827054&onbidPbancNo=898897&pbctNo=10086460&pbctCdtnNo=6121977",
+   "cold": true,
+   "loc_tier": null,
+   "price_tier": 2,
+   "grade": "B",
+   "why": "냉동·저온 · 위치 순위 밖 · 금액 2순위 · 규모 적정",
+   "first_seen": "2026-12-21 21:24",
+   "is_new": true
+  },
+  {
    "id": "m-wongok",
    "src": "법원경매",
    "title": "안성 원곡 천덕산로 창고 2024타경4726",
@@ -295,10 +321,10 @@
    "title": "'저온 물류센터' 다시 보는 글로벌 큰손…인천 원창 1580억에 인수 [fn마켓워치]",
    "addr": "인천",
    "sido": "",
-   "org": "파이낸셜뉴스",
+   "org": "부산파이낸셜뉴스",
    "status": "보도",
    "date": "2026-12-07",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82M0VIbzJNcEJoeHBBTmVZX2IwRlI3TndTRHlfWUttaUw4S2pPaGJucC1OaXBXR3Q3eU0weXNBaXFTYU1QMUFPOVJ3YWtyN2FTc1ZGZXJlSTlpZw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVbHVycFFaSlp6WXg5dGdrajBLbTM0c0xfSDNZdVNtdnRqSGQ3Z2dPd2puLU1ralhCMzNpRlJSQ1FwUlFUWXF1VTRoOGtxM2ZtZUpSVi1zRFVTb0Qw?oc=5",
    "query": "저온 물류센터 매각",
    "cold": true,
    "loc_tier": null,
@@ -306,7 +332,7 @@
    "grade": "C",
    "why": "냉동·저온 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-21 10:37",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:짓는것보다사는게싸다코람코덕평물류센터2천600억인수",
@@ -409,10 +435,10 @@
    "title": "마스턴, 양주 물류센터 공매…눈높이 감정가 43%로 낮춰",
    "addr": "양주",
    "sido": "",
-   "org": "딜사이트",
+   "org": "블로그",
    "status": "보도",
-   "date": "2026-11-06",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HNERwSzV3d1VBSkJmOEZsQjA5Y1N1M2NreFhLU01vTWNUT2czc2xwb0I2WEdIU25TOFFGTTltUzl6dDEtOFNuQmtQeTRzQmc?oc=5",
+   "date": "2026-11-08",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OOGNJWU5EM2VxYnNBU1pLd2hPRnEwdURzTzBLZVlnX2hOMDRab2ozTDNBNy13WHBNeVFoWFlLdzdlSTNKcWd4QXR4clpwOVJIcHkyZ3VZNHNrUQ?oc=5",
    "query": "물류센터 공매",
    "cold": false,
    "loc_tier": null,
@@ -519,25 +545,6 @@
    "grade": "C",
    "why": "냉동·저온 · 위치 2순위 · 금액 1순위 · 규모 범위 밖 · 금액대 밖",
    "first_seen": "2026-10-23 16:25",
-   "is_new": false
-  },
-  {
-   "id": "news:저온창고공실안고회생매각나선마스턴운용용인백암프레시판다",
-   "src": "뉴스",
-   "title": "저온창고 공실 안고 회생 매각 나선 마스턴운용…‘용인 백암프레시’ 판다",
-   "addr": "용인",
-   "sido": "",
-   "org": "딜북뉴스",
-   "status": "보도",
-   "date": "2026-12-07",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcVExX2huLVlqcFVvbW5qU3paVEQ5UUFsVWdrcVdkRERZOWZ6ZGNPMkhkMW5QUzBjTnRtWU1zTFB1c285cUlFNTFzd2NsZzhSSDc4dm01N1g1b2RnVXJKZWRPRzlrVnFScXVMaDRYamdFdmZZODl1R1pDa013TGdHY2xYemZOOHFuNlFINWxuR1lJWWpjZTh6SjdYVk9Vd2F1aXpGR1ZHeWhHNmpQcElYZ0Myc0wxeXhGRnc?oc=5",
-   "query": "저온 물류센터 매각",
-   "cold": true,
-   "loc_tier": 1,
-   "price_tier": null,
-   "grade": "C",
-   "why": "냉동·저온 · 위치 1순위 · 금액 미상",
-   "first_seen": "2026-12-19 19:22",
    "is_new": false
   },
   {
