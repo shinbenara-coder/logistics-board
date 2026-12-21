@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 21:24",
+ "updated": "2026-12-22 03:16",
  "criteria": {
   "regions": [
    "경기",
@@ -137,13 +137,13 @@
    "name": "온비드 공매",
    "ok": true,
    "count": 2,
-   "message": "0005/N p16: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')); 0002/N p2: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+   "message": "0007/N p17: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Read timed out. (read timeout=40); 0005/N p10: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Read timed out. (read timeout=40); 0010/Y p6: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Read timed out. (read timeout=40)"
   },
   {
    "name": "뉴스",
    "ok": true,
-   "count": 16,
-   "message": ""
+   "count": 9,
+   "message": "물류센터 매각 우선협상: not well-formed (invalid token): line 1, column 252; 냉동창고 공매: not well-formed (invalid token): line 1, column 252"
   },
   {
    "name": "수동 등록(경매·중개)",
@@ -243,7 +243,7 @@
    "grade": "B",
    "why": "냉동·저온 · 위치 순위 밖 · 금액 2순위 · 규모 적정",
    "first_seen": "2026-12-21 21:24",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "m-wongok",
@@ -332,44 +332,6 @@
    "grade": "C",
    "why": "냉동·저온 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-21 10:37",
-   "is_new": false
-  },
-  {
-   "id": "news:짓는것보다사는게싸다코람코덕평물류센터2천600억인수",
-   "src": "뉴스",
-   "title": "'짓는 것보다 사는 게 싸다'…코람코,덕평 물류센터 2천600억 인수",
-   "addr": "",
-   "sido": "",
-   "org": "청년일보",
-   "status": "보도",
-   "date": "2026-12-07",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmdEJNMFNaNF9rbVZPX0lfYXNXeEVPRzdDRTYwNkpsRkszTnh6alhwOUxEcFJSMWZ3Y2dBdUVOMHVyUHlOWDZVOUJNT2F3MVVoQUJLOFdza0MwODBsUmg4Q3NsYkRwU2s?oc=5",
-   "query": "물류센터 매각 우선협상",
-   "cold": false,
-   "loc_tier": null,
-   "price_tier": null,
-   "grade": "C",
-   "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
-   "first_seen": "2026-12-19 19:22",
-   "is_new": false
-  },
-  {
-   "id": "news:용인국제물류40퍼시픽투자운용선매입표류에리츠편입안갯속",
-   "src": "뉴스",
-   "title": "[용인 국제물류 4.0] 퍼시픽투자운용, 선매입 표류에 리츠 편입 '안갯속'",
-   "addr": "용인",
-   "sido": "",
-   "org": "DealSite경제TV",
-   "status": "보도",
-   "date": "2026-11-20",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ISm1qRklFM1JyTW11Z0ZfMXRTcjhrdzI3QjcxTmdpRDBUQ0R1VTJNRjh2TmtOLVVlSWFmTDlldl9JZDcwREpiVzJSTWJBc0R3bmRiTXV3?oc=5",
-   "query": "물류센터 매각 우선협상",
-   "cold": false,
-   "loc_tier": 1,
-   "price_tier": null,
-   "grade": "C",
-   "why": "상온/미확인 · 위치 1순위 · 금액 미상",
-   "first_seen": "2026-12-16 01:16",
    "is_new": false
   },
   {
@@ -468,25 +430,6 @@
    "is_new": false
   },
   {
-   "id": "news:세빌스코리아JLL아레나스양지물류센터매각자문완료",
-   "src": "뉴스",
-   "title": "세빌스코리아·JLL, 아레나스 양지 물류센터 매각 자문 완료",
-   "addr": "",
-   "sido": "",
-   "org": "연합뉴스",
-   "status": "보도",
-   "date": "2026-11-26",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Oak9fM3RzZVpObnRGTC1BY18zX1piT09qTXlkUWdXRXFvYkQ3a0J6RGtZNUZ2OWQzZHRzWkJqeXo3Z2FBYVd1aWJHQzY1U3lzUFc3WWd0M0hJS2vSAWBBVV95cUxQR1MtQW9aVU5aTjBveHNmaDRkVnJ4aXhaYVJOOGYzWlRld0tkQUJ4RkNBX0ttOGJMTmNmOHRHTFZHWlhlTFBhNmtqSjhuU1VZaEZLUlJCLUJNQjBaOW8zWUQ?oc=5",
-   "query": "물류센터 매각 우선협상",
-   "cold": false,
-   "loc_tier": null,
-   "price_tier": null,
-   "grade": "C",
-   "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
-   "first_seen": "2026-12-15 06:43",
-   "is_new": false
-  },
-  {
    "id": "news:세빌스코리아JLL코리아아레나스양지물류센터매각자문완료",
    "src": "뉴스",
    "title": "세빌스코리아·JLL코리아, '아레나스 양지 물류센터' 매각자문 완료",
@@ -503,25 +446,6 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-20 10:29",
-   "is_new": false
-  },
-  {
-   "id": "news:이지스자산운용베인캐피탈과평택여주물류센터인수추진",
-   "src": "뉴스",
-   "title": "이지스자산운용, 베인캐피탈과 평택·여주 물류센터 인수 추진",
-   "addr": "여주",
-   "sido": "",
-   "org": "PRESS9",
-   "status": "보도",
-   "date": "2026-11-10",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1IbGZrR1dVMEhqNEZpYUYwMUw1ZGFMSkJSZ0lIZ1lEWlpCZy1BWHRxWWthY05uTVgwOEo5OGhHZmIyYVFPczF0Ukk1dldtazVraFJuOXlpc0NhbjNDdjR0Wk1ZdDZDZw?oc=5",
-   "query": "물류센터 매각 우선협상",
-   "cold": false,
-   "loc_tier": 2,
-   "price_tier": null,
-   "grade": "C",
-   "why": "상온/미확인 · 위치 2순위 · 금액 미상",
-   "first_seen": "2026-12-19 10:44",
    "is_new": false
   },
   {
@@ -548,25 +472,6 @@
    "is_new": false
   },
   {
-   "id": "news:코람코덕평물류센터인수4분기에만12조물류자산확보",
-   "src": "뉴스",
-   "title": "코람코, 덕평물류센터 인수…4분기에만 1.2조 물류자산 확보",
-   "addr": "",
-   "sido": "",
-   "org": "이투데이",
-   "status": "보도",
-   "date": "2026-12-08",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1qWEFGNnA5SEtMSjVKSm11V01oS09FWWJNVzBwUHV5TDB0NmRYbi1zQUtPSmtlVUpxVWtKbmlWTm45TDl4MWR0VlhhNm9rQlpVdWt3Yg?oc=5",
-   "query": "물류센터 매각 우선협상",
-   "cold": false,
-   "loc_tier": null,
-   "price_tier": null,
-   "grade": "C",
-   "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
-   "first_seen": "2026-12-19 10:44",
-   "is_new": false
-  },
-  {
    "id": "news:코람코롯데덕평물류센터2600억원에인수",
    "src": "뉴스",
    "title": "코람코, 롯데 덕평물류센터 2600억원에 인수",
@@ -576,50 +481,12 @@
    "status": "보도",
    "date": "2026-12-07",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tb201dS1ndUFjSExXYUtwa1lhdHlhU2MyM0t5Z25meWNJRFItWFZkYS1HaHN1NXJoS0d3QmxiMF9nTG9wbU9BMEVKWXVrT0MzbzdSa2pHaENVdw?oc=5",
-   "query": "물류센터 매각 우선협상",
+   "query": "물류센터 경매",
    "cold": false,
    "loc_tier": null,
    "price_tier": null,
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
-   "first_seen": "2026-12-15 06:43",
-   "is_new": false
-  },
-  {
-   "id": "news:코람코자산신탁올해물류센터115조원매입지난해46배",
-   "src": "뉴스",
-   "title": "코람코자산신탁, 올해 물류센터 1.15조원 매입···지난해 4.6배",
-   "addr": "",
-   "sido": "",
-   "org": "증권경제신문",
-   "status": "보도",
-   "date": "2026-12-08",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2Sks2bC1JTG9faDFxaHlDbE5oUDNwcUVQZlBLZWl3MlFWdEZzU1doUFNCaWdMWnlwdThRWDVJMTZJbjViaTczU1NYSDlfRVVDWEwzVEVDSE1lM3lMbjBVdjh0MVdBbmhURHBKU0VnWDg1QdIBdkFVX3lxTFBZc1ZVeTFLM3dxbjhLSWsyRmlIbHY3ako3OW5mR3lPZ3ptTmF1LUFhYVVNN1NMc0ItR2FHZHhKWXA0UDc3cldIYTVLR0pNVFJ3Yk9jb01TT0JGMERBVUwxb0xmQ2hRbnN6UEJ1SktFbkdIRzNEWlE?oc=5",
-   "query": "물류센터 매각 우선협상",
-   "cold": false,
-   "loc_tier": null,
-   "price_tier": null,
-   "grade": "C",
-   "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
-   "first_seen": "2026-12-15 06:43",
-   "is_new": false
-  },
-  {
-   "id": "news:페블스톤AEW평택여주물류센터통매각이지스운용베인캐피탈우협선정",
-   "src": "뉴스",
-   "title": "페블스톤·AEW, 평택·여주 물류센터 통매각… 이지스운용·베인캐피탈 우협 선정",
-   "addr": "여주",
-   "sido": "",
-   "org": "Chosunbiz",
-   "status": "보도",
-   "date": "2026-11-10",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNREtDX2dkeUMzclpXN2twbGIyU1lsaUdOcnlGOWxSdUl0VURvWHZMREZyQVYxc0ZlSThEVUtxMjRlMV84NDRfV2V4NUJNNkcxTzhGcVl4bVZLV3V6UlUwVFhjcVRfOU5RM3dJOHJGLVAtYWtYdkd6cHl1UGdMcjU4alAwOTFvZ0HSAZsBQVVfeXFMTmpNVGZXQ3pvR21EUVFGMzBIV21MTDdnSUREenNRM3p1YWZxYUhWelBLTjBLSXhIMmhqQ2RSaDdSdkdhYVVmbXkyY0MtaVdUOVhYOEhHb1J5MmJfZXNyT2tIWmJBVlRBLWdSc19sdnlsRmYtdDZlcENIdzlSbkFGT1NiYVdmSGtYQXNteVJnSkJIa0lDNHV1NXQybE0?oc=5",
-   "query": "물류센터 매각 우선협상",
-   "cold": false,
-   "loc_tier": 2,
-   "price_tier": null,
-   "grade": "C",
-   "why": "상온/미확인 · 위치 2순위 · 금액 미상",
    "first_seen": "2026-12-15 06:43",
    "is_new": false
   },
