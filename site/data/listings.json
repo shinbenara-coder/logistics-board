@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 20:52",
+ "updated": "2026-12-24 01:02",
  "criteria": {
   "regions": [
    "경기",
@@ -137,7 +137,7 @@
    "name": "온비드 공매",
    "ok": true,
    "count": 1,
-   "message": "0007/N p12: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Read timed out. (read timeout=40); 0005/N p10: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')); 0005/Y p9: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+   "message": "0007/N p6: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')); 0005/N p2: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')); 0005/Y p6: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
   },
   {
    "name": "뉴스",
@@ -306,7 +306,7 @@
    "grade": "C",
    "why": "냉동·저온 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-23 20:52",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:용인국제물류40퍼시픽투자운용선매입표류에리츠편입안갯속",
@@ -382,7 +382,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-23 20:52",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:메이트플러스인천그레이트원창물류센터매각자문완료",
@@ -401,7 +401,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-23 20:52",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:세빌스코리아JLL아레나스양지물류센터매각자문완료",
@@ -439,7 +439,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-23 20:52",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:이지스자산운용베인캐피탈과평택여주물류센터인수추진",
@@ -567,7 +567,7 @@
    "sido": "",
    "org": "조선일보",
    "status": "보도",
-   "date": "2026-12-17",
+   "date": "2026-12-16",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjbHZPbk9oSlNjVXNoc3NBRXh3TERlV2lDeEI3bFFzcmZmMm5mcnFaNGFULVRiR25uQkw1RUh6Y2M4SXZYSTVYeUVCTHV6VEFIOWpZR2NaYldfbE56cFNXcnZzN3RKSXRBZ0wybElmSmp2LWhaRDgzXw?oc=5",
    "query": "저온 물류센터 매각",
    "cold": false,
@@ -576,7 +576,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 3순위 · 금액 미상",
    "first_seen": "2026-12-23 20:52",
-   "is_new": true
+   "is_new": false
   }
  ]
 }
