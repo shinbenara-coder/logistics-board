@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 20:28",
+ "updated": "2026-12-28 00:45",
  "criteria": {
   "regions": [
    "경기",
@@ -137,7 +137,7 @@
    "name": "온비드 공매",
    "ok": true,
    "count": 1,
-   "message": "0007/N p12: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')); 0005/N p3: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')); 0005/Y p3: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+   "message": "0007/N p4: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')); 0005/N p14: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Read timed out. (read timeout=40); 0005/Y p3: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Read timed out. (read timeout=40)"
   },
   {
    "name": "뉴스",
