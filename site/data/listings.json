@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 11:27",
+ "updated": "2026-12-28 22:44",
  "criteria": {
   "regions": [
    "경기",
@@ -135,14 +135,14 @@
  "status": [
   {
    "name": "온비드 공매",
-   "ok": true,
-   "count": 2,
-   "message": ""
+   "ok": false,
+   "count": 0,
+   "message": "0007/N p4: 504 {\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICETIMEOUT_ERROR\",\n      \"returnAuthMsg\": \"서; 0005/N p1: 504 {\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICETIMEOUT_ERROR\",\n      \"returnAuthMsg\": \"서; 0005/Y p2: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
   },
   {
    "name": "뉴스",
    "ok": true,
-   "count": 11,
+   "count": 12,
    "message": ""
   },
   {
@@ -220,32 +220,6 @@
    "is_new": false
   },
   {
-   "id": "onbid:2024-1000-078362",
-   "src": "온비드 공매",
-   "title": "인천광역시 서구 원창동 394-25 토지 및 지상 위 창고시설(냉동) 1개동",
-   "addr": "인천광역시 서해구 원창동",
-   "sido": "인천",
-   "usage": "산업용및기타특수용건물 > 창고시설",
-   "org": "신한자산신탁 주식회사",
-   "prpt": "기타일반재산",
-   "area_py": 8639,
-   "land_py": 2203,
-   "appraisal_eok": 1157.0,
-   "price_eok": 387.7,
-   "price_note": "최저입찰가(감정가의 34%)",
-   "fails": 23,
-   "status": "수의계약 가능(최종입찰 2026-09)",
-   "deadline": "2026-09-15 16:00",
-   "url": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?cltrScrnGrpCd=0001&cltrPrptDivCd=0005&onbidCltrno=1827054&onbidPbancNo=898897&pbctNo=10086460&pbctCdtnNo=6121977",
-   "cold": true,
-   "loc_tier": null,
-   "price_tier": 2,
-   "grade": "B",
-   "why": "냉동·저온 · 위치 순위 밖 · 금액 2순위 · 규모 적정",
-   "first_seen": "2026-12-28 11:27",
-   "is_new": true
-  },
-  {
    "id": "m-wongok",
    "src": "법원경매",
    "title": "안성 원곡 천덕산로 창고 2024타경4726",
@@ -290,41 +264,15 @@
    "is_new": false
   },
   {
-   "id": "onbid:2026-1000-058042",
-   "src": "온비드 공매",
-   "title": "경기도 용인시 처인구 원삼면 가재월리 420 창고시설",
-   "addr": "경기도 용인시 처인구 원삼면",
-   "sido": "경기",
-   "usage": "산업용및기타특수용건물 > 창고시설",
-   "org": "한국자산관리공사",
-   "prpt": "기타일반재산",
-   "area_py": 4798,
-   "land_py": 6053,
-   "appraisal_eok": 356.5,
-   "price_eok": 356.5,
-   "price_note": "최저입찰가(감정가의 100%)",
-   "fails": 4,
-   "status": "수의계약 가능(최종입찰 2026-12)",
-   "deadline": "2026-12-15 17:00",
-   "url": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?cltrScrnGrpCd=0001&cltrPrptDivCd=0005&onbidCltrno=2072027&onbidPbancNo=917136&pbctNo=10126510&pbctCdtnNo=6308067",
-   "cold": false,
-   "loc_tier": 1,
-   "price_tier": 2,
-   "grade": "B",
-   "why": "상온/미확인 · 위치 1순위 · 금액 2순위 · 규모 적정",
-   "first_seen": "2026-12-27 11:00",
-   "is_new": false
-  },
-  {
    "id": "news:저온물류센터다시보는글로벌큰손인천원창1580억에인수fn마켓워치",
    "src": "뉴스",
    "title": "'저온 물류센터' 다시 보는 글로벌 큰손…인천 원창 1580억에 인수 [fn마켓워치]",
    "addr": "인천",
    "sido": "",
-   "org": "부산파이낸셜뉴스",
+   "org": "파이낸셜뉴스",
    "status": "보도",
    "date": "2026-12-07",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVbHVycFFaSlp6WXg5dGdrajBLbTM0c0xfSDNZdVNtdnRqSGQ3Z2dPd2puLU1ralhCMzNpRlJSQ1FwUlFUWXF1VTRoOGtxM2ZtZUpSVi1zRFVTb0Qw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82M0VIbzJNcEJoeHBBTmVZX2IwRlI3TndTRHlfWUttaUw4S2pPaGJucC1OaXBXR3Q3eU0weXNBaXFTYU1QMUFPOVJ3YWtyN2FTc1ZGZXJlSTlpZw?oc=5",
    "query": "저온 물류센터 매각",
    "cold": true,
    "loc_tier": null,
@@ -333,6 +281,25 @@
    "why": "냉동·저온 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-23 20:52",
    "is_new": false
+  },
+  {
+   "id": "news:짓는것보다사는게싸다코람코덕평물류센터2천600억인수",
+   "src": "뉴스",
+   "title": "'짓는 것보다 사는 게 싸다'…코람코,덕평 물류센터 2천600억 인수",
+   "addr": "",
+   "sido": "",
+   "org": "청년일보",
+   "status": "보도",
+   "date": "2026-12-07",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmdEJNMFNaNF9rbVZPX0lfYXNXeEVPRzdDRTYwNkpsRkszTnh6alhwOUxEcFJSMWZ3Y2dBdUVOMHVyUHlOWDZVOUJNT2F3MVVoQUJLOFdza0MwODBsUmg4Q3NsYkRwU2s?oc=5",
+   "query": "물류센터 매각 우선협상",
+   "cold": false,
+   "loc_tier": null,
+   "price_tier": null,
+   "grade": "C",
+   "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
+   "first_seen": "2026-12-28 22:44",
+   "is_new": true
   },
   {
    "id": "news:EOD후4개월간교착상태부천내동물류센터선순위대주단중심으로경매추진속도SPI",
