@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 22:44",
+ "updated": "2026-12-29 04:29",
  "criteria": {
   "regions": [
    "경기",
@@ -137,7 +137,7 @@
    "name": "온비드 공매",
    "ok": false,
    "count": 0,
-   "message": "0007/N p4: 504 {\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICETIMEOUT_ERROR\",\n      \"returnAuthMsg\": \"서; 0005/N p1: 504 {\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICETIMEOUT_ERROR\",\n      \"returnAuthMsg\": \"서; 0005/Y p2: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+   "message": "0007/N p2: 504 {\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICETIMEOUT_ERROR\",\n      \"returnAuthMsg\": \"서; 0007/Y p1: 504 {\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICETIMEOUT_ERROR\",\n      \"returnAuthMsg\": \"서; 0005/N p7: 504 {\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICETIMEOUT_ERROR\",\n      \"returnAuthMsg\": \"서"
   },
   {
    "name": "뉴스",
@@ -299,7 +299,7 @@
    "grade": "C",
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2026-12-28 22:44",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "news:EOD후4개월간교착상태부천내동물류센터선순위대주단중심으로경매추진속도SPI",
@@ -349,7 +349,7 @@
    "status": "보도",
    "date": "2026-12-07",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzaWpsb0NjemJHWlM5NjdEZ3NkV1Npczk2RG9wTTdTOFNabmVMVFROb2xoTHhoS2d0UDhFdTRydEtsS0dONzM1UkNUM3R6dUtCaWFxLXB4NS05a0xqSWxTQkdhU3F4anBnckZIYXV1N0o?oc=5",
-   "query": "냉장 물류센터 매각",
+   "query": "저온 물류센터 매각",
    "cold": false,
    "loc_tier": null,
    "price_tier": null,
