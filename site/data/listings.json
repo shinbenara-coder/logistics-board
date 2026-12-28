@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 00:45",
+ "updated": "2026-12-28 11:27",
  "criteria": {
   "regions": [
    "경기",
@@ -136,8 +136,8 @@
   {
    "name": "온비드 공매",
    "ok": true,
-   "count": 1,
-   "message": "0007/N p4: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')); 0005/N p14: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Read timed out. (read timeout=40); 0005/Y p3: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Read timed out. (read timeout=40)"
+   "count": 2,
+   "message": ""
   },
   {
    "name": "뉴스",
@@ -218,6 +218,32 @@
    "why": "냉동·저온 · 위치 2순위 · 금액 3순위 · 규모 적정",
    "first_seen": "2026-10-23 16:25",
    "is_new": false
+  },
+  {
+   "id": "onbid:2024-1000-078362",
+   "src": "온비드 공매",
+   "title": "인천광역시 서구 원창동 394-25 토지 및 지상 위 창고시설(냉동) 1개동",
+   "addr": "인천광역시 서해구 원창동",
+   "sido": "인천",
+   "usage": "산업용및기타특수용건물 > 창고시설",
+   "org": "신한자산신탁 주식회사",
+   "prpt": "기타일반재산",
+   "area_py": 8639,
+   "land_py": 2203,
+   "appraisal_eok": 1157.0,
+   "price_eok": 387.7,
+   "price_note": "최저입찰가(감정가의 34%)",
+   "fails": 23,
+   "status": "수의계약 가능(최종입찰 2026-09)",
+   "deadline": "2026-09-15 16:00",
+   "url": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?cltrScrnGrpCd=0001&cltrPrptDivCd=0005&onbidCltrno=1827054&onbidPbancNo=898897&pbctNo=10086460&pbctCdtnNo=6121977",
+   "cold": true,
+   "loc_tier": null,
+   "price_tier": 2,
+   "grade": "B",
+   "why": "냉동·저온 · 위치 순위 밖 · 금액 2순위 · 규모 적정",
+   "first_seen": "2026-12-28 11:27",
+   "is_new": true
   },
   {
    "id": "m-wongok",
