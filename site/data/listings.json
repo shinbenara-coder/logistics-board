@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 04:29",
+ "updated": "2026-12-29 13:27",
  "criteria": {
   "regions": [
    "경기",
@@ -135,9 +135,9 @@
  "status": [
   {
    "name": "온비드 공매",
-   "ok": false,
-   "count": 0,
-   "message": "0007/N p2: 504 {\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICETIMEOUT_ERROR\",\n      \"returnAuthMsg\": \"서; 0007/Y p1: 504 {\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICETIMEOUT_ERROR\",\n      \"returnAuthMsg\": \"서; 0005/N p7: 504 {\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICETIMEOUT_ERROR\",\n      \"returnAuthMsg\": \"서"
+   "ok": true,
+   "count": 1,
+   "message": "0007/N p5: 504 {\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICETIMEOUT_ERROR\",\n      \"returnAuthMsg\": \"서; 0005/N p1: 504 {\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICETIMEOUT_ERROR\",\n      \"returnAuthMsg\": \"서; 0005/Y p9: 504 {\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICETIMEOUT_ERROR\",\n      \"returnAuthMsg\": \"서"
   },
   {
    "name": "뉴스",
@@ -262,6 +262,32 @@
    "why": "냉동·저온 · 위치 3순위 · 금액 1순위 · 규모 적정",
    "first_seen": "2026-10-23 16:25",
    "is_new": false
+  },
+  {
+   "id": "onbid:2026-1000-058042",
+   "src": "온비드 공매",
+   "title": "경기도 용인시 처인구 원삼면 가재월리 420 창고시설",
+   "addr": "경기도 용인시 처인구 원삼면",
+   "sido": "경기",
+   "usage": "산업용및기타특수용건물 > 창고시설",
+   "org": "한국자산관리공사",
+   "prpt": "기타일반재산",
+   "area_py": 4798,
+   "land_py": 6053,
+   "appraisal_eok": 356.5,
+   "price_eok": 356.5,
+   "price_note": "최저입찰가(감정가의 100%)",
+   "fails": 4,
+   "status": "수의계약 가능(최종입찰 2026-12)",
+   "deadline": "2026-12-15 17:00",
+   "url": "https://www.onbid.co.kr/op/cltrpbancinf/cltrdtl/CltrDtlController/mvmnCltrDtl.do?cltrScrnGrpCd=0001&cltrPrptDivCd=0005&onbidCltrno=2072027&onbidPbancNo=917136&pbctNo=10126510&pbctCdtnNo=6308067",
+   "cold": false,
+   "loc_tier": 1,
+   "price_tier": 2,
+   "grade": "B",
+   "why": "상온/미확인 · 위치 1순위 · 금액 2순위 · 규모 적정",
+   "first_seen": "2026-12-29 13:27",
+   "is_new": true
   },
   {
    "id": "news:저온물류센터다시보는글로벌큰손인천원창1580억에인수fn마켓워치",
