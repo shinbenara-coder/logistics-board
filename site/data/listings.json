@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 20:48",
+ "updated": "2027-01-03 00:53",
  "criteria": {
   "regions": [
    "경기",
@@ -137,12 +137,12 @@
    "name": "온비드 공매",
    "ok": false,
    "count": 0,
-   "message": "0007/N p9: 504 {\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICETIMEOUT_ERROR\",\n      \"returnAuthMsg\": \"서; 0005/N p8: 504 {\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICETIMEOUT_ERROR\",\n      \"returnAuthMsg\": \"서; 0005/Y p1: 504 {\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICETIMEOUT_ERROR\",\n      \"returnAuthMsg\": \"서"
+   "message": "0007/N p6: 504 {\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICETIMEOUT_ERROR\",\n      \"returnAuthMsg\": \"서; 0007/Y p1: 504 {\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICETIMEOUT_ERROR\",\n      \"returnAuthMsg\": \"서; 0005/N p6: 504 {\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICETIMEOUT_ERROR\",\n      \"returnAuthMsg\": \"서"
   },
   {
    "name": "뉴스",
    "ok": true,
-   "count": 14,
+   "count": 13,
    "message": ""
   },
   {
@@ -319,25 +319,6 @@
    "why": "상온/미확인 · 위치 순위 밖 · 금액 미상",
    "first_seen": "2027-01-02 01:57",
    "is_new": false
-  },
-  {
-   "id": "news:용인국제물류40퍼시픽투자운용선매입표류에리츠편입안갯속",
-   "src": "뉴스",
-   "title": "[용인 국제물류 4.0] 퍼시픽투자운용, 선매입 표류에 리츠 편입 '안갯속'",
-   "addr": "용인",
-   "sido": "",
-   "org": "DealSite경제TV",
-   "status": "보도",
-   "date": "2026-11-20",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ISm1qRklFM1JyTW11Z0ZfMXRTcjhrdzI3QjcxTmdpRDBUQ0R1VTJNRjh2TmtOLVVlSWFmTDlldl9JZDcwREpiVzJSTWJBc0R3bmRiTXV3?oc=5",
-   "query": "물류센터 매각 우선협상",
-   "cold": false,
-   "loc_tier": 1,
-   "price_tier": null,
-   "grade": "C",
-   "why": "상온/미확인 · 위치 1순위 · 금액 미상",
-   "first_seen": "2027-01-02 20:48",
-   "is_new": true
   },
   {
    "id": "news:이슈분석코람코4분기물류센터115조원인수우량자산거래회복에도부실PF매각은난항",
